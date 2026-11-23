@@ -1,18 +1,18 @@
-# Market Watch — 2026-11-20
+# Market Watch — 2026-11-23
 
-Updated: 2026-11-20T07:33:43.226279-05:00
+Updated: 2026-11-23T07:25:25.431156-05:00
 
-1. **Nasdaq drops 2.3% and SoftBank plunges 16% as Anthropic debut fails to halt AI sell-off**  
-   Following its record $107.3 billion IPO and private placement pricing at $83 a share, Anthropic debuted on the Nasdaq on Thursday under the ticker ANT, initially lifting U.S. equity futures as gray markets pointed to a jump above 20%. However, the debut failed to halt a broader AI and technology sell-off: the Nasdaq Composite dropped 2.3% on Thursday in a volatile session, and the rout spread to Asian tech stocks on Friday as SoftBank shares plunged more than 16%.
+1. **U.S. tech rout pushes S&P 500 and Dow into correction as Nasdaq erases 2026 gains**  
+   Following Thursday's Nasdaq drop after Anthropic's market debut, the U.S. technology and AI sell-off deepened on Friday into a $4 trillion wipeout, with the Nasdaq tumbling 5.3% to erase its 2026 gains and the S&P 500 and Dow Jones Industrial Average closing in correction territory. Anthropic gave up most of its day-one gains—at one point falling to just 5 cents above its $83 IPO price—while Treasury yields plunged and Alphabet stood out as a rare tech bright spot.
 
-2. **Trump, Xi, and Putin agree to boost global fuel supplies at Shenzhen trilateral summit**  
-   U.S. President Donald Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin held a trilateral meeting in Shenzhen on the sidelines of the APEC summit and agreed to boost global fuel supplies. While the leaders also discussed Ukraine and denuclearization, the talks yielded few other concrete results.
+2. **China, Taiwan, and South Korea deploy market rescue measures as Asian tech rout deepens**  
+   Extending the Asian tech sell-off that began Friday, Chinese and South Korean equities fell further as authorities intervened to stem the rout. China's state-backed funds poured a record amount into ETFs and eased margin requirements, South Korea rolled out phased stabilization measures including a stock stabilization fund, and Taiwan weighed lowering margin requirements after its benchmark index suffered its worst week in 35 years and the largest unwind of leveraged bets in at least three decades.
 
-3. **AMD drops 7% on China short report as California subpoenas Nvidia and Congress scrutinizes 879K chip approvals**  
-   Expanding regulatory and market scrutiny beyond earlier federal probes into Nvidia, AMD shares closed down over 7% after a short seller alleged its firmware appeared at a blacklisted Chinese company, though AMD stated it complies with U.S. law. Meanwhile, California Attorney General Rob Bonta issued a subpoena to Nvidia in an investigation into China chip diversion, and Rep. Brian Mast disclosed that the Commerce Department approved sales of more than 879,000 AI chips to Chinese companies as lawmakers push for tighter export controls.
+3. **Nvidia plunges 14% in worst weekly losing streak since 2008 as Jensen Huang set for Senate testimony**  
+   Expanding on earlier post-earnings losses and state and congressional scrutiny over China chip diversion, Nvidia shares plunged 14% to conclude their longest weekly losing streak since the 2008 financial crisis, dropping the chipmaker to fourth in global market value behind Apple, Microsoft, and Alphabet. Meanwhile, Senate Banking Committee Chairman Tim Scott announced that ousted CEO Jensen Huang will testify publicly before the panel following criticism over his involvement with a suspected Chinese spy.
 
-4. **Iran intensifies Strait of Hormuz oil tanker attacks amid sliding crude prices**  
-   Following an earlier slowdown in outbound liquefied natural gas tanker traffic through the Strait of Hormuz, Iran has intensified its attacks on oil tankers crossing the waterway. The escalation comes even as crude oil prices have slid amid surging Middle East supply.
+4. **CrowdStrike in talks to acquire Zscaler as Zscaler shares jump up to 18%**  
+   CrowdStrike Holdings is in discussions to acquire cybersecurity vendor Zscaler in what would be one of the sector's largest-ever deals. Zscaler, which had a $32 billion market capitalization at Friday's close, saw its shares jump 16% to 18% in extended trading on reports of the talks, continuing a wave of AI-era cybersecurity consolidation.
 
-5. **Japan core inflation hits year high after energy subsidies expire**  
-   Japan's core inflation, which excludes food prices, rose to its highest level this year after the expiration of household energy subsidies pushed up consumer prices, though the reading came in below the 2.3% expected by economists. The price acceleration follows a third-quarter contraction in Japan's economy driven by elevated energy costs.
+5. **Goldman Sachs and Apollo price $32B in SpaceX bonds to fund AI chip purchases**  
+   Goldman Sachs and Apollo priced $32 billion of SpaceX bonds structured to finance AI chip purchases without overburdening corporate balance sheets. The financing follows more than a year of structuring efforts by Goldman Sachs to address the capital requirements of the AI hardware buildout.
