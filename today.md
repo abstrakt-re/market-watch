@@ -1,18 +1,18 @@
-# Market Watch — 2026-11-23
+# Market Watch — 2026-11-24
 
-Updated: 2026-11-23T07:25:25.431156-05:00
+Updated: 2026-11-24T07:15:55.162002-05:00
 
-1. **U.S. tech rout pushes S&P 500 and Dow into correction as Nasdaq erases 2026 gains**  
-   Following Thursday's Nasdaq drop after Anthropic's market debut, the U.S. technology and AI sell-off deepened on Friday into a $4 trillion wipeout, with the Nasdaq tumbling 5.3% to erase its 2026 gains and the S&P 500 and Dow Jones Industrial Average closing in correction territory. Anthropic gave up most of its day-one gains—at one point falling to just 5 cents above its $83 IPO price—while Treasury yields plunged and Alphabet stood out as a rare tech bright spot.
+1. **Nvidia reinstates CEO Jensen Huang after White House assurances, sending shares up 27%**  
+   Reversing its earlier ouster of Jensen Huang and a subsequent $5 trillion market slide, Nvidia's board reinstated Huang as CEO after the Trump administration assured directors he would not pose a national security threat. Nvidia shares surged 27% on the announcement to add nearly $1 trillion in market value, even as bipartisan members of Congress sharply criticized the decision and questioned the White House's national security conclusion.
 
-2. **China, Taiwan, and South Korea deploy market rescue measures as Asian tech rout deepens**  
-   Extending the Asian tech sell-off that began Friday, Chinese and South Korean equities fell further as authorities intervened to stem the rout. China's state-backed funds poured a record amount into ETFs and eased margin requirements, South Korea rolled out phased stabilization measures including a stock stabilization fund, and Taiwan weighed lowering margin requirements after its benchmark index suffered its worst week in 35 years and the largest unwind of leveraged bets in at least three decades.
+2. **Global equities and gold rally as Nasdaq jumps 6.5% on Jensen Huang's return**  
+   Following last week's $4 trillion U.S. tech wipeout and deepening Asian equity losses, Jensen Huang's return to Nvidia sparked a broad global rally, with the Nasdaq Composite rebounding 6.5% to add over $2 trillion in market value. Asian semiconductor and Nvidia supplier stocks jumped—driving limit-up moves in Taiwan and a 2.7% gain in Japan's Nikkei—while the FTSE 100 hit highs, Canadian equities posted their biggest gain since April 2025, and gold rose for a second day, though credit markets remained less bullish and Anthropic still faces a bond-market challenge.
 
-3. **Nvidia plunges 14% in worst weekly losing streak since 2008 as Jensen Huang set for Senate testimony**  
-   Expanding on earlier post-earnings losses and state and congressional scrutiny over China chip diversion, Nvidia shares plunged 14% to conclude their longest weekly losing streak since the 2008 financial crisis, dropping the chipmaker to fourth in global market value behind Apple, Microsoft, and Alphabet. Meanwhile, Senate Banking Committee Chairman Tim Scott announced that ousted CEO Jensen Huang will testify publicly before the panel following criticism over his involvement with a suspected Chinese spy.
+3. **U.S. blacklists Megaspeed and six other firms over advanced chip diversion concerns**  
+   Expanding on earlier state and congressional scrutiny into potential chip diversion, the U.S. added Megaspeed and six other companies to its trade blacklist over concerns about the potential diversion of advanced computing products.
 
-4. **CrowdStrike in talks to acquire Zscaler as Zscaler shares jump up to 18%**  
-   CrowdStrike Holdings is in discussions to acquire cybersecurity vendor Zscaler in what would be one of the sector's largest-ever deals. Zscaler, which had a $32 billion market capitalization at Friday's close, saw its shares jump 16% to 18% in extended trading on reports of the talks, continuing a wave of AI-era cybersecurity consolidation.
+4. **CrowdStrike agrees to acquire Zscaler in $44B all-stock deal**  
+   Following earlier acquisition talks, CrowdStrike agreed to acquire cybersecurity provider Zscaler in an all-stock transaction valued at approximately $44 billion alongside the release of its quarterly results. CrowdStrike CEO George Kurtz publicly defended the deal as a winning combination.
 
-5. **Goldman Sachs and Apollo price $32B in SpaceX bonds to fund AI chip purchases**  
-   Goldman Sachs and Apollo priced $32 billion of SpaceX bonds structured to finance AI chip purchases without overburdening corporate balance sheets. The financing follows more than a year of structuring efforts by Goldman Sachs to address the capital requirements of the AI hardware buildout.
+5. **Keppel agrees to merge M1 and StarHub in all-share Singapore telecom deal**  
+   Keppel Ltd. agreed to merge its M1 unit with StarHub Ltd. in an all-share transaction, combining two of Singapore's major telecommunications operators.
