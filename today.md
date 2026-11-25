@@ -1,18 +1,18 @@
-# Market Watch — 2026-11-24
+# Market Watch — 2026-11-25
 
-Updated: 2026-11-24T07:15:55.162002-05:00
+Updated: 2026-11-25T07:15:13.121899-05:00
 
-1. **Nvidia reinstates CEO Jensen Huang after White House assurances, sending shares up 27%**  
-   Reversing its earlier ouster of Jensen Huang and a subsequent $5 trillion market slide, Nvidia's board reinstated Huang as CEO after the Trump administration assured directors he would not pose a national security threat. Nvidia shares surged 27% on the announcement to add nearly $1 trillion in market value, even as bipartisan members of Congress sharply criticized the decision and questioned the White House's national security conclusion.
+1. **Nasdaq and Asian tech resume sell-off as Anthropic sinks below $83 IPO price**  
+   Reversing Monday's global rally sparked by Jensen Huang's return as Nvidia CEO, the Nasdaq resumed its sell-off on Tuesday as Nvidia and Anthropic shares slumped, with Anthropic falling below its $83 IPO price to extend its slide to three straight sessions amid ongoing concerns over AI financing, chip restrictions, and a market bubble. The renewed rout rippled across Asian technology stocks on Wednesday: Japan's Nikkei fell 2.8% dragged by semiconductor shares, and SoftBank dropped 14%.
 
-2. **Global equities and gold rally as Nasdaq jumps 6.5% on Jensen Huang's return**  
-   Following last week's $4 trillion U.S. tech wipeout and deepening Asian equity losses, Jensen Huang's return to Nvidia sparked a broad global rally, with the Nasdaq Composite rebounding 6.5% to add over $2 trillion in market value. Asian semiconductor and Nvidia supplier stocks jumped—driving limit-up moves in Taiwan and a 2.7% gain in Japan's Nikkei—while the FTSE 100 hit highs, Canadian equities posted their biggest gain since April 2025, and gold rose for a second day, though credit markets remained less bullish and Anthropic still faces a bond-market challenge.
+2. **U.S. prepares tariff hikes on goods from China, the EU, and over a dozen other economies**  
+   The U.S. is set to announce plans to raise tariffs on goods from China, the European Union, and more than a dozen other economies. Higher tariffs directly increase import costs across targeted trade partners.
 
-3. **U.S. blacklists Megaspeed and six other firms over advanced chip diversion concerns**  
-   Expanding on earlier state and congressional scrutiny into potential chip diversion, the U.S. added Megaspeed and six other companies to its trade blacklist over concerns about the potential diversion of advanced computing products.
+3. **Three oil tankers hit mines in Strait of Hormuz as U.S. widens Iran sanctions**  
+   Expanding on earlier Iranian attacks on oil tankers in the Strait of Hormuz, Iran said three tankers caught fire after hitting naval mines despite U.S. escorts, while the U.S. Treasury widened sanctions to cut off Tehran's financial lifelines.
 
-4. **CrowdStrike agrees to acquire Zscaler in $44B all-stock deal**  
-   Following earlier acquisition talks, CrowdStrike agreed to acquire cybersecurity provider Zscaler in an all-stock transaction valued at approximately $44 billion alongside the release of its quarterly results. CrowdStrike CEO George Kurtz publicly defended the deal as a winning combination.
+4. **Australia's October core inflation unexpectedly accelerates, backing hawkish RBA stance**  
+   Australia's core inflation unexpectedly accelerated in October, highlighting persistent price pressures and vindicating hawkish commentary from Reserve Bank of Australia officials following five interest-rate increases this year.
 
-5. **Keppel agrees to merge M1 and StarHub in all-share Singapore telecom deal**  
-   Keppel Ltd. agreed to merge its M1 unit with StarHub Ltd. in an all-share transaction, combining two of Singapore's major telecommunications operators.
+5. **Canadian dollar logs biggest gain in over three months on Bank of Canada inflation warning**  
+   The Canadian dollar posted its largest gain since August after the head of the Bank of Canada warned that higher oil costs will further drive up consumer prices and compound persistent inflation.
