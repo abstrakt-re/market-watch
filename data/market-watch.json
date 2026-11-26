@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-11-25T07:15:13.121899-05:00",
+  "generated_at": "2026-11-26T07:11:04.270793-05:00",
   "signals": [
     {
       "rank": 1,
-      "thesis": "Reversing Monday's global rally sparked by Jensen Huang's return as Nvidia CEO, the Nasdaq resumed its sell-off on Tuesday as Nvidia and Anthropic shares slumped, with Anthropic falling below its $83 IPO price to extend its slide to three straight sessions amid ongoing concerns over AI financing, chip restrictions, and a market bubble. The renewed rout rippled across Asian technology stocks on Wednesday: Japan's Nikkei fell 2.8% dragged by semiconductor shares, and SoftBank dropped 14%.",
-      "title": "Nasdaq and Asian tech resume sell-off as Anthropic sinks below $83 IPO price"
+      "thesis": "The Federal Reserve's preferred inflation gauge, the personal consumption expenditures price index, accelerated to an annual rate of 3.8% in October, matching consensus expectations as markets heavily price in a December interest-rate hike and Fed officials weigh additional tightening toward their 2027 target. Following the flurry of U.S. economic data including the PCE print, U.S. Treasury yields briefly extended their decline.",
+      "title": "U.S. PCE inflation accelerates to 3.8% in October as Treasury yields extend fall"
     },
     {
       "rank": 2,
-      "thesis": "The U.S. is set to announce plans to raise tariffs on goods from China, the European Union, and more than a dozen other economies. Higher tariffs directly increase import costs across targeted trade partners.",
-      "title": "U.S. prepares tariff hikes on goods from China, the EU, and over a dozen other economies"
+      "thesis": "Following reports that Washington was preparing new trade levies, the U.S. formally proposed new tariffs on 14 trading partners, including China and the European Union, to counter foreign trade practices deemed unfair, discriminatory, or burdensome to U.S. commerce. Higher tariffs directly raise import costs for goods from targeted economies.",
+      "title": "U.S. formally proposes new tariffs on 14 trading partners including China and the EU"
     },
     {
       "rank": 3,
-      "thesis": "Expanding on earlier Iranian attacks on oil tankers in the Strait of Hormuz, Iran said three tankers caught fire after hitting naval mines despite U.S. escorts, while the U.S. Treasury widened sanctions to cut off Tehran's financial lifelines.",
-      "title": "Three oil tankers hit mines in Strait of Hormuz as U.S. widens Iran sanctions"
+      "thesis": "South Korea's central bank raised its benchmark interest rate by 25 basis points to 3.25%, the highest level in two years and in line with economist expectations for its final meeting of the year, while also upgrading its economic growth forecast. Higher benchmark rates directly increase domestic borrowing costs.",
+      "title": "South Korea raises benchmark rate to two-year high of 3.25% and upgrades growth forecast"
     },
     {
       "rank": 4,
-      "thesis": "Australia's core inflation unexpectedly accelerated in October, highlighting persistent price pressures and vindicating hawkish commentary from Reserve Bank of Australia officials following five interest-rate increases this year.",
-      "title": "Australia's October core inflation unexpectedly accelerates, backing hawkish RBA stance"
+      "thesis": "SpaceX won Federal Communications Commission approval to deploy 1 million orbital data center satellites into space, overcoming opposition from Amazon and other groups as the company expands its AI and compute infrastructure.",
+      "title": "SpaceX wins FCC approval for 1 million orbital data center satellites"
     },
     {
       "rank": 5,
-      "thesis": "The Canadian dollar posted its largest gain since August after the head of the Bank of Canada warned that higher oil costs will further drive up consumer prices and compound persistent inflation.",
-      "title": "Canadian dollar logs biggest gain in over three months on Bank of Canada inflation warning"
+      "thesis": "Expanding on ongoing federal and congressional scrutiny of Nvidia over potential chip diversion and executive ties to China, a new report revealed that Nvidia's sales chief married a former Super Micro executive whose former company has been linked to chip smuggling.",
+      "title": "Nvidia sales chief linked by marriage to former Super Micro executive tied to chip smuggling"
     }
   ]
 }
