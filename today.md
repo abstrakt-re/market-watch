@@ -1,18 +1,18 @@
-# Market Watch — 2026-11-26
+# Market Watch — 2026-11-27
 
-Updated: 2026-11-26T07:11:04.270793-05:00
+Updated: 2026-11-27T07:08:56.284495-05:00
 
-1. **U.S. PCE inflation accelerates to 3.8% in October as Treasury yields extend fall**  
-   The Federal Reserve's preferred inflation gauge, the personal consumption expenditures price index, accelerated to an annual rate of 3.8% in October, matching consensus expectations as markets heavily price in a December interest-rate hike and Fed officials weigh additional tightening toward their 2027 target. Following the flurry of U.S. economic data including the PCE print, U.S. Treasury yields briefly extended their decline.
+1. **Spain's De Cos set to succeed Lagarde as ECB president amid hawkish policy outlook**  
+   Spain's Pablo Hernández de Cos won the backing needed to succeed Christine Lagarde as European Central Bank president when she steps down early on February 7. He will take over as the central bank confronts choppy growth, political uncertainty, and a worsening inflation outlook that led ECB officials at last month's meeting to envisage further monetary policy tightening.
 
-2. **U.S. formally proposes new tariffs on 14 trading partners including China and the EU**  
-   Following reports that Washington was preparing new trade levies, the U.S. formally proposed new tariffs on 14 trading partners, including China and the European Union, to counter foreign trade practices deemed unfair, discriminatory, or burdensome to U.S. commerce. Higher tariffs directly raise import costs for goods from targeted economies.
+2. **Altria and Japan Tobacco explore $157B takeover and breakup of Imperial Brands**  
+   Altria Group and Japan Tobacco are exploring a potential $157 billion takeover and breakup of London-listed cigarette maker Imperial Brands, in what would be one of the largest UK takeovers in a decade. Japan Tobacco shares climbed following news of the potential tie-up, reversing earlier pressure from Russia-related charges.
 
-3. **South Korea raises benchmark rate to two-year high of 3.25% and upgrades growth forecast**  
-   South Korea's central bank raised its benchmark interest rate by 25 basis points to 3.25%, the highest level in two years and in line with economist expectations for its final meeting of the year, while also upgrading its economic growth forecast. Higher benchmark rates directly increase domestic borrowing costs.
+3. **U.S. tightens China AI chip access as Nvidia halts server shipments to Southeast Asia**  
+   Following a new U.S. Bureau of Industry and Security rule aimed at closing loopholes on remote access to advanced AI chips, Nvidia GPU sellers are seeking new buyers and prospective purchasers have been told to rule out Chinese renters. Separately, Nvidia instructed its manufacturing partners to halt server shipments to four Southeast Asian countries.
 
-4. **SpaceX wins FCC approval for 1 million orbital data center satellites**  
-   SpaceX won Federal Communications Commission approval to deploy 1 million orbital data center satellites into space, overcoming opposition from Amazon and other groups as the company expands its AI and compute infrastructure.
+4. **S&P warns of potential Nvidia credit downgrade over governance risks**  
+   Following the upheaval around Nvidia's ouster and subsequent reinstatement of CEO Jensen Huang, S&P Global Ratings warned that the chipmaker's credit rating could be cut by one notch due to rising management and governance risk.
 
-5. **Nvidia sales chief linked by marriage to former Super Micro executive tied to chip smuggling**  
-   Expanding on ongoing federal and congressional scrutiny of Nvidia over potential chip diversion and executive ties to China, a new report revealed that Nvidia's sales chief married a former Super Micro executive whose former company has been linked to chip smuggling.
+5. **China October industrial profits surge 20.1% on AI manufacturing and exports**  
+   China's industrial profits growth jumped to a five-month high of 20.1% in October, driven by AI-related manufacturing and exports even as domestic household consumption continues to lag.
