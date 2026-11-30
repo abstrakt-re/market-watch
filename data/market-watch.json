@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-11-27T07:08:56.284495-05:00",
+  "generated_at": "2026-11-30T07:11:19.435689-05:00",
   "signals": [
     {
       "rank": 1,
-      "thesis": "Spain's Pablo Hernández de Cos won the backing needed to succeed Christine Lagarde as European Central Bank president when she steps down early on February 7. He will take over as the central bank confronts choppy growth, political uncertainty, and a worsening inflation outlook that led ECB officials at last month's meeting to envisage further monetary policy tightening.",
-      "title": "Spain's De Cos set to succeed Lagarde as ECB president amid hawkish policy outlook"
+      "thesis": "Chinese authorities issued a rare midday statement pledging market liquidity support, sparking a sharp rebound that sent Chinese equities to their best day in more than two years and drove domestic chip stocks to their largest one-day gains on record. The intervention follows earlier emergency regulatory measures across Asia to stem an AI-driven tech rout and ongoing pressure from U.S. chip curbs.",
+      "title": "Beijing's rare midday liquidity pledge sparks biggest Chinese stock rally since 2024"
     },
     {
       "rank": 2,
-      "thesis": "Altria Group and Japan Tobacco are exploring a potential $157 billion takeover and breakup of London-listed cigarette maker Imperial Brands, in what would be one of the largest UK takeovers in a decade. Japan Tobacco shares climbed following news of the potential tie-up, reversing earlier pressure from Russia-related charges.",
-      "title": "Altria and Japan Tobacco explore $157B takeover and breakup of Imperial Brands"
+      "thesis": "China's factory activity contracted for a second consecutive month, indicating that a broader economic slowdown is becoming entrenched. The contraction underscores persistent weakness in the broader economy even after October industrial profits jumped 20.1% on AI-related manufacturing and exports.",
+      "title": "China's factory activity contracts for a second straight month"
     },
     {
       "rank": 3,
-      "thesis": "Following a new U.S. Bureau of Industry and Security rule aimed at closing loopholes on remote access to advanced AI chips, Nvidia GPU sellers are seeking new buyers and prospective purchasers have been told to rule out Chinese renters. Separately, Nvidia instructed its manufacturing partners to halt server shipments to four Southeast Asian countries.",
-      "title": "U.S. tightens China AI chip access as Nvidia halts server shipments to Southeast Asia"
+      "thesis": "OPEC+ reached an agreement in principle to hold oil production quotas steady in the first quarter, according to delegates, as the alliance continues to debate a contentious long-term capacity review.",
+      "title": "OPEC+ agrees in principle to keep Q1 oil production quotas unchanged"
     },
     {
       "rank": 4,
-      "thesis": "Following the upheaval around Nvidia's ouster and subsequent reinstatement of CEO Jensen Huang, S&P Global Ratings warned that the chipmaker's credit rating could be cut by one notch due to rising management and governance risk.",
-      "title": "S&P warns of potential Nvidia credit downgrade over governance risks"
+      "thesis": "Following earlier reports of oil tankers striking mines in the Strait of Hormuz, Iran's Revolutionary Guard claimed a third tanker hit a naval mine while regional shipping traffic remains depressed below prewar levels. Persistent attacks in the waterway continue to sustain a geopolitical risk premium against broader market expectations of an oil supply surplus.",
+      "title": "IRGC claims naval mine strike on tanker as Strait of Hormuz traffic stays below prewar levels"
     },
     {
       "rank": 5,
-      "thesis": "China's industrial profits growth jumped to a five-month high of 20.1% in October, driven by AI-related manufacturing and exports even as domestic household consumption continues to lag.",
-      "title": "China October industrial profits surge 20.1% on AI manufacturing and exports"
+      "thesis": "Dangote Refinery is preparing an initial public offering that could value the company at approximately $47 billion, positioning it to be Africa's largest-ever stock market listing.",
+      "title": "Dangote Refinery prepares IPO at potential $47B valuation"
     }
   ]
 }
