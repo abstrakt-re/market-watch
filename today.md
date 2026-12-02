@@ -1,18 +1,18 @@
-# Market Watch — 2026-12-01
+# Market Watch — 2026-12-02
 
-Updated: 2026-12-01T07:15:57.826180-05:00
+Updated: 2026-12-02T09:17:52.206266-05:00
 
-1. **Saudi Arabia denies OPEC breakup after Iraq exit report as oil heads for 20% monthly drop**  
-   Following OPEC+'s agreement in principle to keep first-quarter production quotas unchanged, the alliance decided to defer key production discussions until next year while Saudi Arabia's energy minister denied that OPEC is breaking up after a report that Iraq is considering leaving. Questions over the group's cohesion have mounted since the United Arab Emirates exited in May, and Brent and WTI crude edged higher Monday but remained on track to fall about 20% in November—their first monthly decline since June—amid concerns over a global supply surplus.
+1. **Berkshire Hathaway's Warren Buffett dies at 96**  
+   Berkshire Hathaway Inc. announced that Warren Buffett died on Tuesday at the age of 96 without providing further details.
 
-2. **SpaceX and Tesla move closer to a merger**  
-   SpaceX and Tesla moved closer to a merger following earlier reports that five directors had been entrusted with negotiating the potential combination. The development comes alongside broader gains in tech stocks and equities.
+2. **Lawmakers rebuke Nvidia's Jensen Huang over China chip diversion and security lapses, stalling tech rebound**  
+   Following his recent reinstatement as Nvidia CEO and earlier U.S. curbs on AI chip access for China, Jensen Huang testified before Congress, where lawmakers said he admitted Nvidia chips had been diverted to China and accused him of "willful blindness" toward national security for leaving his phone and computer unattended around a suspected Chinese spy. Huang maintained that he did not give sensitive information to the suspected spy and that Nvidia had not sold restricted chips to any customer it believed would divert them to China. Lawmakers' criticism following the hearing stalled a multi-day rebound in artificial intelligence stocks and sent Nasdaq futures down 1%.
 
-3. **India's economy expands 7.9%, giving central bank room for a rate hike**  
-   India's economy expanded 7.9%, extending a run of near-8% quarterly growth. The strong expansion gives the Reserve Bank of India more room to tighten monetary policy and raise interest rates to curb persistent inflation.
+3. **Europe's gas inventories fall at fastest pace in a decade as EU moves to end storage mandates**  
+   Europe is depleting its natural gas inventories at the fastest pace in a decade amid Middle East supply disruptions, leaving the region exposed to potential winter price shocks and adding strain to struggling economies and consumers. Simultaneously, the European Union decided to let its mandatory 90% pre-winter gas-storage targets lapse after next year in a return to a market-led system.
 
-4. **South Korea calls in stabilization fund capital, sparking stock market surge**  
-   South Korean stocks surged after authorities asked financial institutions to provide the capital they had pledged to a market stabilization fund created six years ago. The capital call follows months of extreme Kospi volatility and earlier reports that officials and financial firms were considering nearly doubling the rescue fund to around $15 billion.
+4. **Dangote Refinery completes $2B multi-country IPO in Africa's largest listing**  
+   Following earlier preparations for a listing that could value the company at around $47 billion, Nigeria's Dangote Refinery has gone public and raised about $2 billion to fund its expansion. The offering is Africa's largest IPO to date and the continent's first to involve simultaneous listings across multiple countries, drawing first-time investors with a $4 minimum stake.
 
-5. **Anthropic shares top $100 for first time since IPO as CEO calls for AI curbs**  
-   Anthropic shares climbed above $100 for the first time since the company's initial public offering, rebounding from last week's slide below its $83 debut price. At the same time, CEO Dario Amodei published an essay outlining five principles for potential AI legislation and calling to limit the pace of frontier AI model development, which tempered broader optimism in the Asian tech rally.
+5. **Amazon releases Ergo open-weights AI model**  
+   Shortly after unveiling AI-powered office applications to challenge Microsoft, Amazon released Ergo, a fast, cost-effective open-weights AI model.

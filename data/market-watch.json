@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-01T07:15:57.826180-05:00",
+  "generated_at": "2026-12-02T09:17:52.206266-05:00",
   "signals": [
     {
       "rank": 1,
-      "thesis": "Following OPEC+'s agreement in principle to keep first-quarter production quotas unchanged, the alliance decided to defer key production discussions until next year while Saudi Arabia's energy minister denied that OPEC is breaking up after a report that Iraq is considering leaving. Questions over the group's cohesion have mounted since the United Arab Emirates exited in May, and Brent and WTI crude edged higher Monday but remained on track to fall about 20% in November—their first monthly decline since June—amid concerns over a global supply surplus.",
-      "title": "Saudi Arabia denies OPEC breakup after Iraq exit report as oil heads for 20% monthly drop"
+      "thesis": "Berkshire Hathaway Inc. announced that Warren Buffett died on Tuesday at the age of 96 without providing further details.",
+      "title": "Berkshire Hathaway's Warren Buffett dies at 96"
     },
     {
       "rank": 2,
-      "thesis": "SpaceX and Tesla moved closer to a merger following earlier reports that five directors had been entrusted with negotiating the potential combination. The development comes alongside broader gains in tech stocks and equities.",
-      "title": "SpaceX and Tesla move closer to a merger"
+      "thesis": "Following his recent reinstatement as Nvidia CEO and earlier U.S. curbs on AI chip access for China, Jensen Huang testified before Congress, where lawmakers said he admitted Nvidia chips had been diverted to China and accused him of \"willful blindness\" toward national security for leaving his phone and computer unattended around a suspected Chinese spy. Huang maintained that he did not give sensitive information to the suspected spy and that Nvidia had not sold restricted chips to any customer it believed would divert them to China. Lawmakers' criticism following the hearing stalled a multi-day rebound in artificial intelligence stocks and sent Nasdaq futures down 1%.",
+      "title": "Lawmakers rebuke Nvidia's Jensen Huang over China chip diversion and security lapses, stalling tech rebound"
     },
     {
       "rank": 3,
-      "thesis": "India's economy expanded 7.9%, extending a run of near-8% quarterly growth. The strong expansion gives the Reserve Bank of India more room to tighten monetary policy and raise interest rates to curb persistent inflation.",
-      "title": "India's economy expands 7.9%, giving central bank room for a rate hike"
+      "thesis": "Europe is depleting its natural gas inventories at the fastest pace in a decade amid Middle East supply disruptions, leaving the region exposed to potential winter price shocks and adding strain to struggling economies and consumers. Simultaneously, the European Union decided to let its mandatory 90% pre-winter gas-storage targets lapse after next year in a return to a market-led system.",
+      "title": "Europe's gas inventories fall at fastest pace in a decade as EU moves to end storage mandates"
     },
     {
       "rank": 4,
-      "thesis": "South Korean stocks surged after authorities asked financial institutions to provide the capital they had pledged to a market stabilization fund created six years ago. The capital call follows months of extreme Kospi volatility and earlier reports that officials and financial firms were considering nearly doubling the rescue fund to around $15 billion.",
-      "title": "South Korea calls in stabilization fund capital, sparking stock market surge"
+      "thesis": "Following earlier preparations for a listing that could value the company at around $47 billion, Nigeria's Dangote Refinery has gone public and raised about $2 billion to fund its expansion. The offering is Africa's largest IPO to date and the continent's first to involve simultaneous listings across multiple countries, drawing first-time investors with a $4 minimum stake.",
+      "title": "Dangote Refinery completes $2B multi-country IPO in Africa's largest listing"
     },
     {
       "rank": 5,
-      "thesis": "Anthropic shares climbed above $100 for the first time since the company's initial public offering, rebounding from last week's slide below its $83 debut price. At the same time, CEO Dario Amodei published an essay outlining five principles for potential AI legislation and calling to limit the pace of frontier AI model development, which tempered broader optimism in the Asian tech rally.",
-      "title": "Anthropic shares top $100 for first time since IPO as CEO calls for AI curbs"
+      "thesis": "Shortly after unveiling AI-powered office applications to challenge Microsoft, Amazon released Ergo, a fast, cost-effective open-weights AI model.",
+      "title": "Amazon releases Ergo open-weights AI model"
     }
   ]
 }
