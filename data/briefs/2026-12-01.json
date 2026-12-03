@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-01T07:15:57.826180-05:00",
+  "signals": [
+    {
+      "id": "c917cb57-befc-4eed-b276-05245b20c1e8",
+      "rank": 1,
+      "tags": [
+        "Saudi Arabia",
+        "OPEC+",
+        "Iraq",
+        "Oil",
+        "United Arab Emirates",
+        "West Texas Intermediate"
+      ],
+      "thesis": "Following OPEC+'s agreement in principle to keep first-quarter production quotas unchanged, the alliance decided to defer key production discussions until next year while Saudi Arabia's energy minister denied that OPEC is breaking up after a report that Iraq is considering leaving. Questions over the group's cohesion have mounted since the United Arab Emirates exited in May, and Brent and WTI crude edged higher Monday but remained on track to fall about 20% in November—their first monthly decline since June—amid concerns over a global supply surplus.",
+      "title": "Saudi Arabia denies OPEC breakup after Iraq exit report as oil heads for 20% monthly drop"
+    },
+    {
+      "id": "93fea63a-a1a4-44ee-b9e3-dd340a6751c8",
+      "rank": 2,
+      "tags": [
+        "SpaceX",
+        "Tesla"
+      ],
+      "thesis": "SpaceX and Tesla moved closer to a merger following earlier reports that five directors had been entrusted with negotiating the potential combination. The development comes alongside broader gains in tech stocks and equities.",
+      "title": "SpaceX and Tesla move closer to a merger"
+    },
+    {
+      "id": "fec9b911-974f-4e09-8885-2fe4694f1d24",
+      "rank": 3,
+      "tags": [
+        "India"
+      ],
+      "thesis": "India's economy expanded 7.9%, extending a run of near-8% quarterly growth. The strong expansion gives the Reserve Bank of India more room to tighten monetary policy and raise interest rates to curb persistent inflation.",
+      "title": "India's economy expands 7.9%, giving central bank room for a rate hike"
+    },
+    {
+      "id": "e376f097-0514-4dd1-8142-e85e0833572c",
+      "rank": 4,
+      "tags": [
+        "South Korea"
+      ],
+      "thesis": "South Korean stocks surged after authorities asked financial institutions to provide the capital they had pledged to a market stabilization fund created six years ago. The capital call follows months of extreme Kospi volatility and earlier reports that officials and financial firms were considering nearly doubling the rescue fund to around $15 billion.",
+      "title": "South Korea calls in stabilization fund capital, sparking stock market surge"
+    },
+    {
+      "id": "9143ced6-9dad-4abc-9261-c9ed1797f610",
+      "rank": 5,
+      "tags": [
+        "Anthropic",
+        "Dario Amodei"
+      ],
+      "thesis": "Anthropic shares climbed above $100 for the first time since the company's initial public offering, rebounding from last week's slide below its $83 debut price. At the same time, CEO Dario Amodei published an essay outlining five principles for potential AI legislation and calling to limit the pace of frontier AI model development, which tempered broader optimism in the Asian tech rally.",
+      "title": "Anthropic shares top $100 for first time since IPO as CEO calls for AI curbs"
+    }
+  ]
+}

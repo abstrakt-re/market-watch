@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-02T09:17:52.206266-05:00",
+  "signals": [
+    {
+      "id": "65b397b8-fab2-4b4b-a761-d0f99a64aa79",
+      "rank": 1,
+      "tags": [
+        "Berkshire Hathaway",
+        "Warren Buffett"
+      ],
+      "thesis": "Berkshire Hathaway Inc. announced that Warren Buffett died on Tuesday at the age of 96 without providing further details.",
+      "title": "Berkshire Hathaway's Warren Buffett dies at 96"
+    },
+    {
+      "id": "a96389b7-7249-447f-b6cf-0c442d76cab4",
+      "rank": 2,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "China",
+        "Nasdaq Futures"
+      ],
+      "thesis": "Following his recent reinstatement as Nvidia CEO and earlier U.S. curbs on AI chip access for China, Jensen Huang testified before Congress, where lawmakers said he admitted Nvidia chips had been diverted to China and accused him of \"willful blindness\" toward national security for leaving his phone and computer unattended around a suspected Chinese spy. Huang maintained that he did not give sensitive information to the suspected spy and that Nvidia had not sold restricted chips to any customer it believed would divert them to China. Lawmakers' criticism following the hearing stalled a multi-day rebound in artificial intelligence stocks and sent Nasdaq futures down 1%.",
+      "title": "Lawmakers rebuke Nvidia's Jensen Huang over China chip diversion and security lapses, stalling tech rebound"
+    },
+    {
+      "id": "563f66fe-5436-4531-b7a4-39583a0201bb",
+      "rank": 3,
+      "tags": [
+        "Europe",
+        "Brussels",
+        "natural gas"
+      ],
+      "thesis": "Europe is depleting its natural gas inventories at the fastest pace in a decade amid Middle East supply disruptions, leaving the region exposed to potential winter price shocks and adding strain to struggling economies and consumers. Simultaneously, the European Union decided to let its mandatory 90% pre-winter gas-storage targets lapse after next year in a return to a market-led system.",
+      "title": "Europe's gas inventories fall at fastest pace in a decade as EU moves to end storage mandates"
+    },
+    {
+      "id": "c8fa5fb0-60d3-4236-9f76-6b526b5b712e",
+      "rank": 4,
+      "tags": [
+        "Aliko Dangote",
+        "Dangote Refinery",
+        "Africa",
+        "Nigeria"
+      ],
+      "thesis": "Following earlier preparations for a listing that could value the company at around $47 billion, Nigeria's Dangote Refinery has gone public and raised about $2 billion to fund its expansion. The offering is Africa's largest IPO to date and the continent's first to involve simultaneous listings across multiple countries, drawing first-time investors with a $4 minimum stake.",
+      "title": "Dangote Refinery completes $2B multi-country IPO in Africa's largest listing"
+    },
+    {
+      "id": "20f9eb81-8215-4fdf-a3d1-e6ffb847da6e",
+      "rank": 5,
+      "tags": [
+        "Amazon",
+        "Amazon Ergo"
+      ],
+      "thesis": "Shortly after unveiling AI-powered office applications to challenge Microsoft, Amazon released Ergo, a fast, cost-effective open-weights AI model.",
+      "title": "Amazon releases Ergo open-weights AI model"
+    }
+  ]
+}

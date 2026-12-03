@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-11-25T07:15:13.121899-05:00",
+  "signals": [
+    {
+      "id": "4577d570-7772-4567-b513-8bb60e50e6d6",
+      "rank": 1,
+      "tags": [
+        "Nasdaq Composite",
+        "Anthropic",
+        "Jensen Huang",
+        "Nvidia",
+        "Japan",
+        "Nikkei 225",
+        "SoftBank"
+      ],
+      "thesis": "Reversing Monday's global rally sparked by Jensen Huang's return as Nvidia CEO, the Nasdaq resumed its sell-off on Tuesday as Nvidia and Anthropic shares slumped, with Anthropic falling below its $83 IPO price to extend its slide to three straight sessions amid ongoing concerns over AI financing, chip restrictions, and a market bubble. The renewed rout rippled across Asian technology stocks on Wednesday: Japan's Nikkei fell 2.8% dragged by semiconductor shares, and SoftBank dropped 14%.",
+      "title": "Nasdaq and Asian tech resume sell-off as Anthropic sinks below $83 IPO price"
+    },
+    {
+      "id": "2773c103-9c60-4ced-9c8e-0496b87f1ce8",
+      "rank": 2,
+      "tags": [
+        "China",
+        "Brussels"
+      ],
+      "thesis": "The U.S. is set to announce plans to raise tariffs on goods from China, the European Union, and more than a dozen other economies. Higher tariffs directly increase import costs across targeted trade partners.",
+      "title": "U.S. prepares tariff hikes on goods from China, the EU, and over a dozen other economies"
+    },
+    {
+      "id": "8af220ab-d033-4500-b0a3-efc23bd3816c",
+      "rank": 3,
+      "tags": [
+        "Strait of Hormuz",
+        "Iran"
+      ],
+      "thesis": "Expanding on earlier Iranian attacks on oil tankers in the Strait of Hormuz, Iran said three tankers caught fire after hitting naval mines despite U.S. escorts, while the U.S. Treasury widened sanctions to cut off Tehran's financial lifelines.",
+      "title": "Three oil tankers hit mines in Strait of Hormuz as U.S. widens Iran sanctions"
+    },
+    {
+      "id": "29eb177d-e584-40fe-9253-8be45c40d361",
+      "rank": 4,
+      "tags": [
+        "Australia",
+        "Reserve Bank of Australia"
+      ],
+      "thesis": "Australia's core inflation unexpectedly accelerated in October, highlighting persistent price pressures and vindicating hawkish commentary from Reserve Bank of Australia officials following five interest-rate increases this year.",
+      "title": "Australia's October core inflation unexpectedly accelerates, backing hawkish RBA stance"
+    },
+    {
+      "id": "00e4d933-0578-4d54-9af2-aecec973876e",
+      "rank": 5,
+      "tags": [
+        "Canadian Dollar",
+        "Bank of Canada"
+      ],
+      "thesis": "The Canadian dollar posted its largest gain since August after the head of the Bank of Canada warned that higher oil costs will further drive up consumer prices and compound persistent inflation.",
+      "title": "Canadian dollar logs biggest gain in over three months on Bank of Canada inflation warning"
+    }
+  ]
+}

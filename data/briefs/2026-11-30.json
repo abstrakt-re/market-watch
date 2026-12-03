@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-11-30T07:11:19.435689-05:00",
+  "signals": [
+    {
+      "id": "005aa7d2-381e-4767-8d02-8575e46d4766",
+      "rank": 1,
+      "tags": [],
+      "thesis": "Chinese authorities issued a rare midday statement pledging market liquidity support, sparking a sharp rebound that sent Chinese equities to their best day in more than two years and drove domestic chip stocks to their largest one-day gains on record. The intervention follows earlier emergency regulatory measures across Asia to stem an AI-driven tech rout and ongoing pressure from U.S. chip curbs.",
+      "title": "Beijing's rare midday liquidity pledge sparks biggest Chinese stock rally since 2024"
+    },
+    {
+      "id": "98637a98-9414-4203-b90f-af6a0e35753b",
+      "rank": 2,
+      "tags": [
+        "China"
+      ],
+      "thesis": "China's factory activity contracted for a second consecutive month, indicating that a broader economic slowdown is becoming entrenched. The contraction underscores persistent weakness in the broader economy even after October industrial profits jumped 20.1% on AI-related manufacturing and exports.",
+      "title": "China's factory activity contracts for a second straight month"
+    },
+    {
+      "id": "52f52ff3-4439-427c-b8c2-439e9cdd28e2",
+      "rank": 3,
+      "tags": [
+        "OPEC+"
+      ],
+      "thesis": "OPEC+ reached an agreement in principle to hold oil production quotas steady in the first quarter, according to delegates, as the alliance continues to debate a contentious long-term capacity review.",
+      "title": "OPEC+ agrees in principle to keep Q1 oil production quotas unchanged"
+    },
+    {
+      "id": "b30afd36-1d71-4d98-a29e-45e6aaf61589",
+      "rank": 4,
+      "tags": [
+        "Islamic Revolutionary Guard Corps",
+        "Strait of Hormuz",
+        "Iran"
+      ],
+      "thesis": "Following earlier reports of oil tankers striking mines in the Strait of Hormuz, Iran's Revolutionary Guard claimed a third tanker hit a naval mine while regional shipping traffic remains depressed below prewar levels. Persistent attacks in the waterway continue to sustain a geopolitical risk premium against broader market expectations of an oil supply surplus.",
+      "title": "IRGC claims naval mine strike on tanker as Strait of Hormuz traffic stays below prewar levels"
+    },
+    {
+      "id": "4d91794f-7b0f-417d-8c08-0a25abed50b8",
+      "rank": 5,
+      "tags": [
+        "Dangote Refinery",
+        "Africa"
+      ],
+      "thesis": "Dangote Refinery is preparing an initial public offering that could value the company at approximately $47 billion, positioning it to be Africa's largest-ever stock market listing.",
+      "title": "Dangote Refinery prepares IPO at potential $47B valuation"
+    }
+  ]
+}

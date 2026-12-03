@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-11-10T07:16:12.949187-05:00",
+  "signals": [
+    {
+      "id": "c327e143-ae77-4b6f-8069-509bcb14a789",
+      "rank": 1,
+      "tags": [
+        "Christopher Waller",
+        "Federal Reserve",
+        "Dow Jones Industrial Average",
+        "Nasdaq Composite"
+      ],
+      "thesis": "Building on the strong October employment report that raised the odds of a December Federal Reserve rate hike, Fed Governor Christopher Waller stated he supports a rate increase next month and would back a half-percentage-point hike if Tuesday's inflation data shows continued acceleration. His remarks halted a sharp Monday rebound in U.S. equities that had sent the Dow up more than 1,100 points and the Nasdaq higher following last week's AI-led rout.",
+      "title": "Fed's Waller backs December rate hike and opens door to 50 bps move, pausing stock rebound"
+    },
+    {
+      "id": "3f66fbe5-5dfd-41d5-8a8b-f6574005f4ab",
+      "rank": 2,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Dow Jones Industrial Average",
+        "Nasdaq Composite",
+        "China"
+      ],
+      "thesis": "Following Monday's slide in Nvidia shares after its board opened an investigation into CEO Jensen Huang's affair with an alleged Chinese intelligence asset—which saw the chipmaker sink even as the S&P 500, Dow, and Nasdaq rallied—the stock edged higher on Tuesday. Investors are weighing ongoing congressional scrutiny, potential succession risks, and the broader U.S.-China tech rivalry against bullish options positioning.",
+      "title": "Nvidia shares edge higher after decoupling from broader market rally amid CEO espionage probe"
+    },
+    {
+      "id": "d6fcf2f4-7483-4792-9175-cdb885813f82",
+      "rank": 3,
+      "tags": [
+        "Donald Trump",
+        "Iran"
+      ],
+      "thesis": "Following recent minor U.S. strikes near the Strait of Hormuz and conditional warnings linked to nuclear talks, President Donald Trump stated that the Iran war will end \"fairly soon\" and downplayed the likelihood of further strikes, asserting that Iran is militarily finished due to the destruction of its navy and surging inflation.",
+      "title": "Trump says Iran war will end 'fairly soon' and downplays new strikes"
+    },
+    {
+      "id": "adee987b-e53b-4d55-b4ea-3516bad53372",
+      "rank": 4,
+      "tags": [
+        "SoftBank",
+        "Intel"
+      ],
+      "thesis": "SoftBank Group swung to a $7 billion loss in its fiscal second quarter ended September 30, driven by losses tied to U.S. data centers and a decline in Intel shares.",
+      "title": "SoftBank swings to $7B fiscal Q2 loss on U.S. data center hit and Intel decline"
+    },
+    {
+      "id": "4fe31f99-72d0-4721-9630-893eea10ddb4",
+      "rank": 5,
+      "tags": [
+        "Food and Drug Administration",
+        "Wegovy",
+        "Zepbound"
+      ],
+      "thesis": "The U.S. Food and Drug Administration warned of evidence linking popular GLP-1 weight-management and diabetes drugs, including Wegovy and Zepbound, to a potentially increased risk of a rare eye condition causing vision loss. The regulatory warning follows Novo Nordisk's recent quarterly earnings beat and guidance hike driven by strong Wegovy pill sales.",
+      "title": "FDA warns of vision loss risk linked to GLP-1 drugs like Wegovy and Zepbound"
+    }
+  ]
+}

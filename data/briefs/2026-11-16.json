@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-11-16T08:02:44.033166-05:00",
+  "signals": [
+    {
+      "id": "d352e2aa-b444-46f1-add8-33b923801299",
+      "rank": 1,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Scott Bessent",
+        "Anthropic",
+        "Howard Lutnick",
+        "China"
+      ],
+      "thesis": "Following Jensen Huang's Thursday resignation and a tiny Friday morning bounce, Nvidia shares slid again to pull broader U.S. stocks lower ahead of the chipmaker's upcoming earnings report and Anthropic's IPO next week. Meanwhile, a battle over Nvidia's leadership has emerged: Huang has discussed a potential comeback with allies as tech executives and major shareholders back his return, whereas Treasury Secretary Scott Bessent called for a dramatic shakeup and urged the appointment of an outside CEO while criticizing Howard Lutnick's Commerce Department over suspected chip diversion to China.",
+      "title": "Nvidia shares resume slide as shareholders back Jensen Huang comeback while Bessent urges outside CEO"
+    },
+    {
+      "id": "b7fd3ae1-01df-48e1-8685-2b369928cce8",
+      "rank": 2,
+      "tags": [
+        "China",
+        "Donald Trump",
+        "Xi Jinping",
+        "United States"
+      ],
+      "thesis": "The United States and key allies signed a new accord aimed at countering China on artificial intelligence and keeping Beijing out of AI supply chains. The agreement comes ahead of diplomatic meetings between U.S. President Donald Trump and Chinese President Xi Jinping this week and amidst heightened Washington scrutiny over suspected AI chip diversion to China.",
+      "title": "U.S. and allies sign accord to exclude China from AI supply chains ahead of Trump-Xi talks"
+    },
+    {
+      "id": "dd4a3113-2a44-4050-a319-121362b450f4",
+      "rank": 3,
+      "tags": [
+        "China"
+      ],
+      "thesis": "Compounding October's weaker-than-expected credit figures and loan contraction, China's October industrial output, retail sales, and investment all missed analyst estimates. The broad-based slowdown underscores fading domestic economic momentum and leaves China increasingly reliant on external demand.",
+      "title": "China's October industrial output, retail sales, and investment miss estimates as domestic slowdown deepens"
+    },
+    {
+      "id": "9a4310b6-35dd-49c1-aef5-30c7b3ad0dff",
+      "rank": 4,
+      "tags": [
+        "Japan",
+        "Iran"
+      ],
+      "thesis": "Japan's economy unexpectedly contracted in the third quarter as elevated energy costs weighed on activity. The expiration of household energy subsidies in September left the economy directly exposed to higher energy prices driven by the ongoing Iran war.",
+      "title": "Japan's economy unexpectedly contracts in Q3 after subsidy expiration exposes households to Iran war energy costs"
+    },
+    {
+      "id": "eb06c902-2454-4be9-a705-e0330f463f69",
+      "rank": 5,
+      "tags": [
+        "10-year Treasury",
+        "TD Securities"
+      ],
+      "thesis": "After hotter-than-expected October CPI data and hawkish Federal Reserve commentary previously drove the 10-year U.S. Treasury yield back to 5%, the 10-year yield fell on Monday. TD Securities stated that 10-year Treasurys are attractive to buy during phases of weakness.",
+      "title": "U.S. 10-year Treasury yield pulls back as TD Securities backs buying dips"
+    }
+  ]
+}

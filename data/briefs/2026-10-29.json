@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-10-29T07:20:19.178849-04:00",
+  "signals": [
+    {
+      "id": "01e7ca19-9ff4-4ed5-9455-b620334d4e74",
+      "rank": 1,
+      "tags": [
+        "Federal Reserve",
+        "Gold",
+        "Kevin Warsh"
+      ],
+      "thesis": "Following its September rate increase and hotter-than-expected September inflation data, the Federal Reserve kept interest rates unchanged as widely expected and offered limited guidance on a potential December hike. Stocks and 10-year Treasury yields edged higher while gold dipped below $4,000 an ounce as Wall Street read Chair Kevin Warsh as hesitant to hike aggressively.",
+      "title": "Federal Reserve holds rates steady with limited December guidance"
+    },
+    {
+      "id": "d9c41694-9604-4cc1-9e35-cc6d644b4286",
+      "rank": 2,
+      "tags": [
+        "Alphabet",
+        "Samsung",
+        "Samsung Electronics"
+      ],
+      "thesis": "Alphabet missed third-quarter earnings and revenue expectations—its first top- and bottom-line miss in nearly four years—sending its shares down 10% as it held 2026 capital expenditures unchanged while projecting a significant increase in 2027. Alongside a slide in Samsung Electronics shares despite record third-quarter profit, the results snapped this week's technology rally and revived investor concerns over heavy AI spending.",
+      "title": "Alphabet and Samsung earnings drags snap tech stock rally"
+    },
+    {
+      "id": "31cecf6c-0c36-40bd-b80e-8052f561bcf3",
+      "rank": 3,
+      "tags": [
+        "Microsoft",
+        "Microsoft Azure",
+        "CoreWeave",
+        "Nebius",
+        "IREN"
+      ],
+      "thesis": "Following recent voluntary buyout offers to 60,000 employees to balance AI infrastructure spending with capital efficiency, Microsoft reported better-than-expected quarterly earnings and revenue driven by 48% Azure growth, lifting its stock 4%. However, Microsoft's lower-than-expected capital expenditure figure signaled that infrastructure partners are taking longer to deliver capacity, sending shares of neocloud providers CoreWeave, Nebius, and IREN lower.",
+      "title": "Microsoft beats on 48% Azure growth while lower capex hits neocloud stocks"
+    },
+    {
+      "id": "5a86ea3d-b06f-40b9-850a-db90ff6eaa48",
+      "rank": 4,
+      "tags": [
+        "JD Vance",
+        "Iran"
+      ],
+      "thesis": "Following recent diplomatic efforts including the Saudi defense minister's trip to Iran and reports of potential post-midterm U.S. military action, Vice President Vance engaged Iran to revive peace talks.",
+      "title": "Vice President Vance engages Iran to revive peace talks"
+    },
+    {
+      "id": "23314b96-bfe6-4030-9c65-ab40c1d4e074",
+      "rank": 5,
+      "tags": [
+        "Britain",
+        "John Healey"
+      ],
+      "thesis": "Following anticipation over fiscal discipline in the Burnham government's first Autumn Budget and a newly proposed package to cushion household energy bills, UK Chancellor John Healey raised taxes on UK banks and vowed to keep public finances stable.",
+      "title": "UK Chancellor John Healey raises bank taxes in Autumn Budget"
+    }
+  ]
+}

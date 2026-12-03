@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-11-19T07:30:33.570560-05:00",
+  "signals": [
+    {
+      "id": "fec081a2-8b73-47e8-899e-bdf0310dff4f",
+      "rank": 1,
+      "tags": [
+        "Anthropic",
+        "SpaceX",
+        "Nasdaq",
+        "SK Telecom"
+      ],
+      "thesis": "Following earlier guidance that it would price at or above its $70 to $78 range, Anthropic priced its upsized IPO at $83 a share, raising over $81 billion in the base offering and $107.3 billion alongside co-founder share sales and a private placement. The deal tops SpaceX's $75 billion base offering as the largest IPO on record, with shares set to begin trading Thursday on the Nasdaq under the ticker ANT and delivering a $3 billion windfall for early investor SK Telecom.",
+      "title": "Anthropic prices upsized IPO at $83 a share to raise record $81B+"
+    },
+    {
+      "id": "9951a988-cdf5-4694-aa6d-706e8a4cd46b",
+      "rank": 2,
+      "tags": [
+        "Christopher Waller",
+        "Federal Reserve"
+      ],
+      "thesis": "Minutes from the Federal Reserve's October meeting, where policymakers held the benchmark rate at 3.75% to 4%, showed officials expect further rate hikes and are concerned about the inflationary impact of AI. Reinforcing the hawkish shift after recent hot inflation data, Fed Governor Christopher Waller urged the central bank to consider a half-percentage-point rate hike at its December meeting to combat inflation remaining above its 2% target.",
+      "title": "Fed Governor Waller floats 50-bps December hike as FOMC minutes flag AI inflation risks"
+    },
+    {
+      "id": "f5666849-884a-4cdb-a806-438780903433",
+      "rank": 3,
+      "tags": [
+        "Nvidia",
+        "Colette Kress",
+        "Jensen Huang"
+      ],
+      "thesis": "Although Nvidia's raised sales forecast under interim CEO Colette Kress initially lifted global tech and U.S. equity futures, the chipmaker's shares ultimately fell 2.9% on Wednesday for a fifth consecutive session of losses. Investors remained unconvinced by the earnings call as the board maintained that ousted CEO Jensen Huang will not be reinstated.",
+      "title": "Nvidia shares fall 2.9% for fifth straight loss as earnings call fails to calm post-Huang nerves"
+    },
+    {
+      "id": "4eaf54ee-d4ed-4ee3-b84e-f89e8cdbc08f",
+      "rank": 4,
+      "tags": [
+        "Palo Alto Networks",
+        "Applied Compute"
+      ],
+      "thesis": "Palo Alto Networks agreed to acquire AI startup Applied Compute for $4.5 billion as it expands its portfolio of cybersecurity tools to counter AI threats. The company's shares rose 7% following its earnings report, helping drive a broader cybersecurity rally that supported technology stocks.",
+      "title": "Palo Alto Networks acquires AI startup Applied Compute for $4.5B as shares jump 7%"
+    },
+    {
+      "id": "a71e7285-8f91-4a24-9887-c53ec078a9c5",
+      "rank": 5,
+      "tags": [
+        "liquefied natural gas",
+        "Strait of Hormuz"
+      ],
+      "thesis": "Satellite and ship-tracking data indicate that outbound liquefied natural gas tanker traffic through the Strait of Hormuz declined over the past week. The slowdown suggests shipowners are exercising greater caution following a recent flurry of attacks in the Middle East.",
+      "title": "Outbound LNG tanker traffic through Strait of Hormuz slows after Middle East attacks"
+    }
+  ]
+}
