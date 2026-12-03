@@ -1,18 +1,18 @@
-# Market Watch — 2026-12-02
+# Market Watch — 2026-12-03
 
-Updated: 2026-12-02T09:17:52.206266-05:00
+Updated: 2026-12-03T07:54:03.143990-05:00
 
-1. **Berkshire Hathaway's Warren Buffett dies at 96**  
-   Berkshire Hathaway Inc. announced that Warren Buffett died on Tuesday at the age of 96 without providing further details.
+1. **Bitcoin plunges 11% to two-year low after NSA urges immediate post-quantum encryption upgrades**  
+   Following Anthropic's research identifying vulnerabilities in quantum-proof encryption standards, the NSA advised an immediate transition to post-quantum cryptography and the U.S. government warned of weaknesses in present-day encryption systems. The warnings sent Bitcoin plunging 11% to its lowest level since September 2024 on fears that AI or quantum advances could undermine cryptocurrency security, sparking a broader pullback from risk that pushed stocks lower and lifted bond prices.
 
-2. **Lawmakers rebuke Nvidia's Jensen Huang over China chip diversion and security lapses, stalling tech rebound**  
-   Following his recent reinstatement as Nvidia CEO and earlier U.S. curbs on AI chip access for China, Jensen Huang testified before Congress, where lawmakers said he admitted Nvidia chips had been diverted to China and accused him of "willful blindness" toward national security for leaving his phone and computer unattended around a suspected Chinese spy. Huang maintained that he did not give sensitive information to the suspected spy and that Nvidia had not sold restricted chips to any customer it believed would divert them to China. Lawmakers' criticism following the hearing stalled a multi-day rebound in artificial intelligence stocks and sent Nasdaq futures down 1%.
+2. **Nvidia scrutiny widens with Iran satellite report, accounting questions, and spy job-request testimony**  
+   Following initial congressional criticism of Nvidia CEO Jensen Huang over chip diversion and security lapses, CNBC reported that Nvidia chips helped train a Chinese satellite's AI that Iran subsequently used to target U.S. military bases. Meanwhile, Sens. Elizabeth Warren and Ron Wyden questioned whether Nvidia altered its accounting practices to conceal suspect chip sales tied to China smuggling, and House testimony from general counsel Tim Teter revealed the suspected Chinese spy had asked Huang for a job ahead of Huang's public Senate Banking Committee hearing on Thursday.
 
-3. **Europe's gas inventories fall at fastest pace in a decade as EU moves to end storage mandates**  
-   Europe is depleting its natural gas inventories at the fastest pace in a decade amid Middle East supply disruptions, leaving the region exposed to potential winter price shocks and adding strain to struggling economies and consumers. Simultaneously, the European Union decided to let its mandatory 90% pre-winter gas-storage targets lapse after next year in a return to a market-led system.
+3. **Salesforce shares sink 10% on weak current-quarter forecast**  
+   Salesforce shares fell 10% after the company issued a disappointing earnings and revenue forecast for the current quarter, offsetting third-quarter results that beat top- and bottom-line expectations.
 
-4. **Dangote Refinery completes $2B multi-country IPO in Africa's largest listing**  
-   Following earlier preparations for a listing that could value the company at around $47 billion, Nigeria's Dangote Refinery has gone public and raised about $2 billion to fund its expansion. The offering is Africa's largest IPO to date and the continent's first to involve simultaneous listings across multiple countries, drawing first-time investors with a $4 minimum stake.
+4. **Snowflake jumps 10% on Q3 revenue beat, strong outlook, and Oracle cloud expansion**  
+   Snowflake shares rose 10% after the company beat third-quarter revenue expectations and issued a strong forecast while expanding its AI capabilities and bringing its software to the Oracle cloud.
 
-5. **Amazon releases Ergo open-weights AI model**  
-   Shortly after unveiling AI-powered office applications to challenge Microsoft, Amazon released Ergo, a fast, cost-effective open-weights AI model.
+5. **Northern Star shares rise nearly 5% as Gold Fields sweetens takeover bid**  
+   Shares of Australia's largest gold miner, Northern Star Resources, climbed nearly 5% after the company said it is assessing an improved cash-and-stock takeover offer from South African rival Gold Fields.
