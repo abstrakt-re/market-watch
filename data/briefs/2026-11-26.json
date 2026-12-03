@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-11-26T07:11:04.270793-05:00",
+  "signals": [
+    {
+      "id": "89f57f5f-2d9e-49ef-8221-a08354e83b91",
+      "rank": 1,
+      "tags": [
+        "Treasury yields",
+        "Federal Reserve",
+        "Personal Consumption Expenditures Price Index"
+      ],
+      "thesis": "The Federal Reserve's preferred inflation gauge, the personal consumption expenditures price index, accelerated to an annual rate of 3.8% in October, matching consensus expectations as markets heavily price in a December interest-rate hike and Fed officials weigh additional tightening toward their 2027 target. Following the flurry of U.S. economic data including the PCE print, U.S. Treasury yields briefly extended their decline.",
+      "title": "U.S. PCE inflation accelerates to 3.8% in October as Treasury yields extend fall"
+    },
+    {
+      "id": "fa442f1c-413c-43d2-b13f-99a17dc61893",
+      "rank": 2,
+      "tags": [
+        "China",
+        "Brussels"
+      ],
+      "thesis": "Following reports that Washington was preparing new trade levies, the U.S. formally proposed new tariffs on 14 trading partners, including China and the European Union, to counter foreign trade practices deemed unfair, discriminatory, or burdensome to U.S. commerce. Higher tariffs directly raise import costs for goods from targeted economies.",
+      "title": "U.S. formally proposes new tariffs on 14 trading partners including China and the EU"
+    },
+    {
+      "id": "a1a0bdd5-09df-4d18-956f-51abc5bbc6e0",
+      "rank": 3,
+      "tags": [
+        "South Korea"
+      ],
+      "thesis": "South Korea's central bank raised its benchmark interest rate by 25 basis points to 3.25%, the highest level in two years and in line with economist expectations for its final meeting of the year, while also upgrading its economic growth forecast. Higher benchmark rates directly increase domestic borrowing costs.",
+      "title": "South Korea raises benchmark rate to two-year high of 3.25% and upgrades growth forecast"
+    },
+    {
+      "id": "34e757ea-eb77-4569-b296-6f543801b414",
+      "rank": 4,
+      "tags": [
+        "SpaceX",
+        "Federal Communications Commission",
+        "Amazon"
+      ],
+      "thesis": "SpaceX won Federal Communications Commission approval to deploy 1 million orbital data center satellites into space, overcoming opposition from Amazon and other groups as the company expands its AI and compute infrastructure.",
+      "title": "SpaceX wins FCC approval for 1 million orbital data center satellites"
+    },
+    {
+      "id": "570d0420-81f2-4528-a571-5fce650d2b93",
+      "rank": 5,
+      "tags": [
+        "Nvidia",
+        "Super Micro Computer Inc.",
+        "China"
+      ],
+      "thesis": "Expanding on ongoing federal and congressional scrutiny of Nvidia over potential chip diversion and executive ties to China, a new report revealed that Nvidia's sales chief married a former Super Micro executive whose former company has been linked to chip smuggling.",
+      "title": "Nvidia sales chief linked by marriage to former Super Micro executive tied to chip smuggling"
+    }
+  ]
+}

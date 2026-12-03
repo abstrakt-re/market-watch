@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-11-02T07:32:25.295155-05:00",
+  "signals": [
+    {
+      "id": "d8a1a327-a85c-425a-856b-a604c7fd8b7b",
+      "rank": 1,
+      "tags": [
+        "Nasdaq Composite",
+        "Intel",
+        "Amazon",
+        "Federal Reserve"
+      ],
+      "thesis": "Following initial post-earnings slides in Alphabet, Amazon, and Intel, a deepening AI and technology selloff pushed the Nasdaq down 2.9% to its first three-week losing streak since March and its worst month in over a year. Intel suffered its worst daily decline since the 1970s, wiping about $12 billion off the U.S. government's stake, while the broader equity drop drove further gains in U.S. Treasuries even as Federal Reserve officials signaled support for rate hikes.",
+      "title": "Deepening AI selloff pushes Nasdaq to worst month in over a year as Intel suffers historic drop"
+    },
+    {
+      "id": "b16165a2-9598-4e6d-a18c-5f73bf07f86d",
+      "rank": 2,
+      "tags": [
+        "Binance"
+      ],
+      "thesis": "Following its initial transaction halt and asset freezes, Binance's 20-minute security breach is now confirmed at a record $6.3 billion, surpassing initial estimates of up to $5.6 billion and exceeding the exchange's dedicated insurance reserves. Binance stated it replaced roughly 95% of the stolen assets—up from 90% earlier in the weekend—and resumed customer withdrawals, recording $3.64 billion in net outflows representing 2.1% of its total assets.",
+      "title": "Binance resumes withdrawals and records $3.64B in net outflows after covering 95% of $6.3B hack"
+    },
+    {
+      "id": "973d99ba-de31-4af0-bd04-0c8ed3b896f4",
+      "rank": 3,
+      "tags": [
+        "Oil",
+        "Donald Trump",
+        "Iran",
+        "Middle East"
+      ],
+      "thesis": "Building on Vice President Vance's recent outreach to Tehran, oil prices declined following a report that President Donald Trump wants to give diplomatic efforts with Iran more time before any move to resume U.S. military strikes. The pullback comes even as Middle East diplomats warn that a renewed conflict between the U.S. and Iran would be more damaging than previous rounds of fighting.",
+      "title": "Oil drops as Trump reportedly gives Iran diplomacy more time before potential strikes"
+    },
+    {
+      "id": "e2eb4fce-0ba3-4087-84fd-c7322722e31c",
+      "rank": 4,
+      "tags": [
+        "OpenAI"
+      ],
+      "thesis": "OpenAI pared back its fundraising target and is now seeking up to $20 billion in its latest in-progress funding round, according to a person familiar with the deal.",
+      "title": "OpenAI pares fundraising goal to up to $20B in latest round"
+    },
+    {
+      "id": "464331ec-9c16-427b-9ecf-42886e7d6550",
+      "rank": 5,
+      "tags": [
+        "Ryanair",
+        "Middle East",
+        "Michael O'Leary"
+      ],
+      "thesis": "Ryanair initiated a cost-cutting drive to help offset a €2 billion ($2.2 billion) jump in fuel charges next year driven by the Middle East conflict. CEO Michael O'Leary warned that rising fuel costs could push European airfares up by as much as 20% in 2027, while the conflict is also weighing on consumer willingness to book flights.",
+      "title": "Ryanair launches cost drive and warns of 20% fare hikes on $2.2B fuel bill surge"
+    }
+  ]
+}

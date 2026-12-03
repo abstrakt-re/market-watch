@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-03T07:54:03.143990-05:00",
+  "signals": [
+    {
+      "id": "39a79c62-49ba-4a18-b24d-0b52c54e8346",
+      "rank": 1,
+      "tags": [
+        "Bitcoin",
+        "National Security Agency",
+        "post-quantum cryptography"
+      ],
+      "thesis": "继Anthropic的研究发现抗量子加密标准存在漏洞后，美国国家安全局（NSA）建议立即向后量子密码学过渡，美国政府也对现有加密系统的弱点发出警告。由于市场担忧人工智能或量子技术的进步可能破坏加密货币的安全性，这些警告导致比特币暴跌11%，创下2024年9月以来的最低水平，并引发更广泛的避险情绪，拖累股市下跌、推高债券价格。",
+      "title": "美国国家安全局敦促立即升级后量子加密技术，比特币暴跌11%至两年低点"
+    },
+    {
+      "id": "0618eaa9-1b6a-476f-9ac4-752cad9712b7",
+      "rank": 2,
+      "tags": [
+        "Nvidia",
+        "Iran",
+        "Ron Wyden",
+        "China",
+        "Teter",
+        "Senate Banking Committee"
+      ],
+      "thesis": "继国会最初就芯片转运和安全漏洞批评英伟达首席执行官黄仁勋之后，CNBC报道称，英伟达芯片帮助训练了一颗中国卫星的AI系统，而伊朗随后利用该系统瞄准美军基地。与此同时，参议员伊丽莎白·沃伦和罗恩·怀登质疑英伟达是否更改了会计做法以隐瞒与中国走私有关的可疑芯片销售；此外，在黄仁勋周四出席参议院银行委员会公开听证会之前，总法律顾问Tim Teter在众议院作证时披露，该名中国间谍嫌疑人曾向黄仁勋求职。",
+      "title": "英伟达面临的审查升级：涉伊朗卫星报道、会计质疑及间谍求职证词"
+    },
+    {
+      "id": "165f557b-f19f-4a4b-a9be-6fd42720511a",
+      "rank": 3,
+      "tags": [
+        "Salesforce"
+      ],
+      "thesis": "Salesforce股价下跌10%，原因是该公司发布的当前季度盈利和营收指引令人失望，抵消了第三季度营收和利润双双超出预期的利好。",
+      "title": "Salesforce当季业绩指引疲软，股价大跌10%"
+    },
+    {
+      "id": "79f1e25d-32d6-4002-8b5a-2f9f73997e84",
+      "rank": 4,
+      "tags": [
+        "Snowflake",
+        "Oracle"
+      ],
+      "thesis": "Snowflake股价上涨10%，此前该公司第三季度营收超出预期并发布强劲业绩指引，同时扩展了AI功能并将其软件引入甲骨文（Oracle）云平台。",
+      "title": "Snowflake第三季度营收超预期、前景强劲且扩展甲骨文云合作，股价大涨10%"
+    },
+    {
+      "id": "a86e3fff-fce2-4fac-8ef8-3a430748b6c3",
+      "rank": 5,
+      "tags": [
+        "Northern Star Resources",
+        "Gold",
+        "Gold Fields",
+        "Australia"
+      ],
+      "thesis": "澳大利亚最大黄金矿商Northern Star Resources表示正在评估南非竞争对手Gold Fields提高后的现金加股票收购报价，其股价随之攀升近5%。",
+      "title": "Gold Fields提高收购报价，Northern Star股价上涨近5%"
+    }
+  ]
+}

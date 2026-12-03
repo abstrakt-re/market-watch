@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-11-27T07:08:56.284495-05:00",
+  "signals": [
+    {
+      "id": "1adc7c12-fb42-47aa-9c20-d2c4b22af803",
+      "rank": 1,
+      "tags": [
+        "Spain",
+        "Christine Lagarde",
+        "Pablo Hernández de Cos",
+        "European Central Bank"
+      ],
+      "thesis": "Spain's Pablo Hernández de Cos won the backing needed to succeed Christine Lagarde as European Central Bank president when she steps down early on February 7. He will take over as the central bank confronts choppy growth, political uncertainty, and a worsening inflation outlook that led ECB officials at last month's meeting to envisage further monetary policy tightening.",
+      "title": "Spain's De Cos set to succeed Lagarde as ECB president amid hawkish policy outlook"
+    },
+    {
+      "id": "2bcc450b-1e09-42be-946f-6545dd3700ce",
+      "rank": 2,
+      "tags": [
+        "Japan Tobacco Inc.",
+        "Imperial Brands",
+        "Altria Group",
+        "Britain"
+      ],
+      "thesis": "Altria Group and Japan Tobacco are exploring a potential $157 billion takeover and breakup of London-listed cigarette maker Imperial Brands, in what would be one of the largest UK takeovers in a decade. Japan Tobacco shares climbed following news of the potential tie-up, reversing earlier pressure from Russia-related charges.",
+      "title": "Altria and Japan Tobacco explore $157B takeover and breakup of Imperial Brands"
+    },
+    {
+      "id": "07da04e0-cf0b-48a6-a18e-ac4480b6aa15",
+      "rank": 3,
+      "tags": [
+        "China",
+        "Nvidia",
+        "Bureau of Industry and Security"
+      ],
+      "thesis": "Following a new U.S. Bureau of Industry and Security rule aimed at closing loopholes on remote access to advanced AI chips, Nvidia GPU sellers are seeking new buyers and prospective purchasers have been told to rule out Chinese renters. Separately, Nvidia instructed its manufacturing partners to halt server shipments to four Southeast Asian countries.",
+      "title": "U.S. tightens China AI chip access as Nvidia halts server shipments to Southeast Asia"
+    },
+    {
+      "id": "581d2aa7-debd-4583-88d9-9e00ede60f4a",
+      "rank": 4,
+      "tags": [
+        "S&P Global Ratings",
+        "Nvidia"
+      ],
+      "thesis": "Following the upheaval around Nvidia's ouster and subsequent reinstatement of CEO Jensen Huang, S&P Global Ratings warned that the chipmaker's credit rating could be cut by one notch due to rising management and governance risk.",
+      "title": "S&P warns of potential Nvidia credit downgrade over governance risks"
+    },
+    {
+      "id": "36bd0a5f-f555-4252-9853-e2b4ea1aeda3",
+      "rank": 5,
+      "tags": [
+        "China"
+      ],
+      "thesis": "China's industrial profits growth jumped to a five-month high of 20.1% in October, driven by AI-related manufacturing and exports even as domestic household consumption continues to lag.",
+      "title": "China October industrial profits surge 20.1% on AI manufacturing and exports"
+    }
+  ]
+}

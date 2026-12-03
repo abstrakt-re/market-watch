@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-11-09T07:17:53.667305-05:00",
+  "signals": [
+    {
+      "id": "09f08fbd-df3e-4ec8-a370-75f00b565d94",
+      "rank": 1,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "thesis": "Nvidia shares fell roughly 5% in premarket trading after the company's board launched an independent investigation into whether CEO Jensen Huang was targeted by a foreign intelligence effort. The probe follows Huang's admission to an affair with an executive suspected of working for Chinese intelligence and growing bipartisan demands in Congress for him to testify.",
+      "title": "Nvidia shares slide 5% as board probes CEO Jensen Huang's relationship with alleged Chinese spy"
+    },
+    {
+      "id": "c5cfe03c-b2df-4048-a934-a535fd9f2da6",
+      "rank": 2,
+      "tags": [
+        "Federal Reserve"
+      ],
+      "thesis": "A stronger-than-expected U.S. October employment report showed hiring broadening across white-collar, manufacturing, and transportation sectors, strengthening the case for another Federal Reserve interest-rate hike in December. The data counters earlier bond market positioning that had anticipated fading odds of additional Fed rate increases.",
+      "title": "Broadening U.S. October job gains raise odds of December Fed rate hike"
+    },
+    {
+      "id": "3f910652-96ad-49cb-be9a-d9f7a12a9474",
+      "rank": 3,
+      "tags": [
+        "China",
+        "Producer Price Index"
+      ],
+      "thesis": "China's Producer Price Index rose 5.7% in October, surpassing the 5.3% Reuters consensus estimate and marking the highest wholesale inflation reading in more than four years even as consumer inflation slowed.",
+      "title": "China October wholesale inflation hits four-year high of 5.7% as consumer measure slows"
+    },
+    {
+      "id": "4c1dc9c6-5302-46d2-82a5-0d2eede28e62",
+      "rank": 4,
+      "tags": [
+        "Iran",
+        "Houthis",
+        "Riyadh",
+        "Saudi Aramco",
+        "Donald Trump",
+        "Qeshm Island",
+        "Strait of Hormuz"
+      ],
+      "thesis": "Following earlier oil market declines on hopes for Middle East negotiations, President Donald Trump confirmed the U.S. carried out minor strikes on Iran as two missiles hit Qeshm Island near the Strait of Hormuz, before stating that renewed U.S. strikes are highly unlikely if talks over Iran's nuclear program and the strait progress. Separately, a Houthi attack damaged the Saudi Aramco Tower in Riyadh's financial district, about a month after deadly strikes hit the capital's airport.",
+      "title": "U.S. conducts minor strikes on Iran and Houthis hit Riyadh's Aramco Tower amid nuclear talks"
+    },
+    {
+      "id": "6c5d6c63-cbb3-4466-91b0-666676be2ad4",
+      "rank": 5,
+      "tags": [
+        "Berkshire Hathaway",
+        "Greg Abel"
+      ],
+      "thesis": "Berkshire Hathaway spent a record $9.6 billion repurchasing its own shares in the third quarter, more than doubling its buyback pace as CEO Greg Abel deployed the conglomerate's cash reserves. However, third-quarter net income fell 28% due to smaller investment gains and weaker insurance underwriting profits.",
+      "title": "Berkshire Hathaway posts record $9.6B Q3 share buybacks as net income drops 28%"
+    }
+  ]
+}

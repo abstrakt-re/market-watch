@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-10-22T07:22:21.122800-04:00",
+  "signals": [
+    {
+      "id": "b54b4ec8-f39f-431a-8553-a555097c8548",
+      "rank": 1,
+      "tags": [
+        "Meta",
+        "Muse",
+        "New Mexico",
+        "Cambridge Analytica"
+      ],
+      "thesis": "Meta Platforms reported a strong third quarter and guidance while laying out an ambitious monetization roadmap for its Muse AI model, which it launched as Muse Spark Open last week. Separately, the New Mexico Department of Justice ordered Meta to pay a $25 billion penalty in its Cambridge Analytica case.",
+      "title": "Meta beats Q3 estimates and outlines Muse AI monetization amid $25B New Mexico penalty"
+    },
+    {
+      "id": "84b6cbf7-5ac1-47ad-ad06-75365ce66abb",
+      "rank": 2,
+      "tags": [
+        "Tesla",
+        "SpaceX",
+        "Super Micro Computer Inc.",
+        "Elon Musk"
+      ],
+      "thesis": "Building on SpaceX's earnings beat and merger committee announcement, SpaceX shares jumped 8% and joined Super Micro Computer's preliminary fiscal first-quarter revenue guidance raise to $18.5 billion–$19.5 billion (up from $14.5 billion–$15.5 billion) in sparking a relief rally across U.S. chip and AI stocks. Tesla subsequently reported third-quarter earnings and sales that beat Wall Street expectations even as auto revenue declined and profit fell with batteries proving a barrier to growth, while CEO Elon Musk declined further comment on a SpaceX tie-up.",
+      "title": "Tesla beats Q3 expectations despite lower profit and auto revenue as SpaceX earnings lift AI stocks"
+    },
+    {
+      "id": "e0768fbd-7052-4604-af5a-7320920998db",
+      "rank": 3,
+      "tags": [
+        "French 10-year bond yield",
+        "France"
+      ],
+      "thesis": "Extending the sell-off in French government bonds, France's 10-year yield reached 5% for the first time since 2002, pushing borrowing costs to a 24-year high. The surge underscores investor concern as the government faces pressure to cut spending while deploying troops to contain violent protests demanding higher public outlays.",
+      "title": "French 10-year bond yield hits 5% for first time since 2002 amid spending-cut unrest"
+    },
+    {
+      "id": "733bcb64-24dc-413a-95a3-b728c140b3b8",
+      "rank": 4,
+      "tags": [
+        "IBM",
+        "Arvind Krishna"
+      ],
+      "thesis": "IBM beat third-quarter top- and bottom-line expectations as CEO Arvind Krishna highlighted client demand in artificial intelligence.",
+      "title": "IBM beats Q3 revenue and earnings estimates on AI demand"
+    },
+    {
+      "id": "0cb738e5-96c4-410e-bb2f-c4e6db77c8be",
+      "rank": 5,
+      "tags": [
+        "Jio",
+        "Reliance",
+        "Nifty"
+      ],
+      "thesis": "Jio's $3.2 billion initial public offering saw overwhelming demand on its first day of bidding, contrasting with recent stock-market weakness in parent Reliance Industries and the broader Nifty index.",
+      "title": "Jio's $3.2B IPO draws strong day-one demand despite Reliance and Nifty weakness"
+    }
+  ]
+}

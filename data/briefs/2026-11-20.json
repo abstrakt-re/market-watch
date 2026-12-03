@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-11-20T07:33:43.226279-05:00",
+  "signals": [
+    {
+      "id": "d203e84a-cebc-4ebe-877b-3628014954d1",
+      "rank": 1,
+      "tags": [
+        "Nasdaq",
+        "Nasdaq Composite",
+        "SoftBank",
+        "Anthropic"
+      ],
+      "thesis": "Following its record $107.3 billion IPO and private placement pricing at $83 a share, Anthropic debuted on the Nasdaq on Thursday under the ticker ANT, initially lifting U.S. equity futures as gray markets pointed to a jump above 20%. However, the debut failed to halt a broader AI and technology sell-off: the Nasdaq Composite dropped 2.3% on Thursday in a volatile session, and the rout spread to Asian tech stocks on Friday as SoftBank shares plunged more than 16%.",
+      "title": "Nasdaq drops 2.3% and SoftBank plunges 16% as Anthropic debut fails to halt AI sell-off"
+    },
+    {
+      "id": "1bd78591-55ff-4ce0-a611-01006749f343",
+      "rank": 2,
+      "tags": [
+        "Donald Trump",
+        "Xi Jinping",
+        "Vladimir Putin",
+        "Shenzhen"
+      ],
+      "thesis": "U.S. President Donald Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin held a trilateral meeting in Shenzhen on the sidelines of the APEC summit and agreed to boost global fuel supplies. While the leaders also discussed Ukraine and denuclearization, the talks yielded few other concrete results.",
+      "title": "Trump, Xi, and Putin agree to boost global fuel supplies at Shenzhen trilateral summit"
+    },
+    {
+      "id": "66018260-a390-4bbb-9e5f-843e9effa8f8",
+      "rank": 3,
+      "tags": [
+        "AMD",
+        "China",
+        "California",
+        "Nvidia",
+        "United States Congress",
+        "Rob Bonta",
+        "Brian Mast"
+      ],
+      "thesis": "Expanding regulatory and market scrutiny beyond earlier federal probes into Nvidia, AMD shares closed down over 7% after a short seller alleged its firmware appeared at a blacklisted Chinese company, though AMD stated it complies with U.S. law. Meanwhile, California Attorney General Rob Bonta issued a subpoena to Nvidia in an investigation into China chip diversion, and Rep. Brian Mast disclosed that the Commerce Department approved sales of more than 879,000 AI chips to Chinese companies as lawmakers push for tighter export controls.",
+      "title": "AMD drops 7% on China short report as California subpoenas Nvidia and Congress scrutinizes 879K chip approvals"
+    },
+    {
+      "id": "6d867dc0-a998-4147-990a-63788a808594",
+      "rank": 4,
+      "tags": [
+        "Iran",
+        "Strait of Hormuz",
+        "Middle East"
+      ],
+      "thesis": "Following an earlier slowdown in outbound liquefied natural gas tanker traffic through the Strait of Hormuz, Iran has intensified its attacks on oil tankers crossing the waterway. The escalation comes even as crude oil prices have slid amid surging Middle East supply.",
+      "title": "Iran intensifies Strait of Hormuz oil tanker attacks amid sliding crude prices"
+    },
+    {
+      "id": "cdb3bd91-7f8e-4a43-a24f-b7687d2e4e09",
+      "rank": 5,
+      "tags": [
+        "Japan"
+      ],
+      "thesis": "Japan's core inflation, which excludes food prices, rose to its highest level this year after the expiration of household energy subsidies pushed up consumer prices, though the reading came in below the 2.3% expected by economists. The price acceleration follows a third-quarter contraction in Japan's economy driven by elevated energy costs.",
+      "title": "Japan core inflation hits year high after energy subsidies expire"
+    }
+  ]
+}

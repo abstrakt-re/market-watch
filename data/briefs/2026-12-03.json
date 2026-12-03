@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-03T07:54:03.143990-05:00",
+  "signals": [
+    {
+      "id": "39a79c62-49ba-4a18-b24d-0b52c54e8346",
+      "rank": 1,
+      "tags": [
+        "Bitcoin",
+        "National Security Agency",
+        "post-quantum cryptography"
+      ],
+      "thesis": "Following Anthropic's research identifying vulnerabilities in quantum-proof encryption standards, the NSA advised an immediate transition to post-quantum cryptography and the U.S. government warned of weaknesses in present-day encryption systems. The warnings sent Bitcoin plunging 11% to its lowest level since September 2024 on fears that AI or quantum advances could undermine cryptocurrency security, sparking a broader pullback from risk that pushed stocks lower and lifted bond prices.",
+      "title": "Bitcoin plunges 11% to two-year low after NSA urges immediate post-quantum encryption upgrades"
+    },
+    {
+      "id": "0618eaa9-1b6a-476f-9ac4-752cad9712b7",
+      "rank": 2,
+      "tags": [
+        "Nvidia",
+        "Iran",
+        "Ron Wyden",
+        "China",
+        "Teter",
+        "Senate Banking Committee"
+      ],
+      "thesis": "Following initial congressional criticism of Nvidia CEO Jensen Huang over chip diversion and security lapses, CNBC reported that Nvidia chips helped train a Chinese satellite's AI that Iran subsequently used to target U.S. military bases. Meanwhile, Sens. Elizabeth Warren and Ron Wyden questioned whether Nvidia altered its accounting practices to conceal suspect chip sales tied to China smuggling, and House testimony from general counsel Tim Teter revealed the suspected Chinese spy had asked Huang for a job ahead of Huang's public Senate Banking Committee hearing on Thursday.",
+      "title": "Nvidia scrutiny widens with Iran satellite report, accounting questions, and spy job-request testimony"
+    },
+    {
+      "id": "165f557b-f19f-4a4b-a9be-6fd42720511a",
+      "rank": 3,
+      "tags": [
+        "Salesforce"
+      ],
+      "thesis": "Salesforce shares fell 10% after the company issued a disappointing earnings and revenue forecast for the current quarter, offsetting third-quarter results that beat top- and bottom-line expectations.",
+      "title": "Salesforce shares sink 10% on weak current-quarter forecast"
+    },
+    {
+      "id": "79f1e25d-32d6-4002-8b5a-2f9f73997e84",
+      "rank": 4,
+      "tags": [
+        "Snowflake",
+        "Oracle"
+      ],
+      "thesis": "Snowflake shares rose 10% after the company beat third-quarter revenue expectations and issued a strong forecast while expanding its AI capabilities and bringing its software to the Oracle cloud.",
+      "title": "Snowflake jumps 10% on Q3 revenue beat, strong outlook, and Oracle cloud expansion"
+    },
+    {
+      "id": "a86e3fff-fce2-4fac-8ef8-3a430748b6c3",
+      "rank": 5,
+      "tags": [
+        "Northern Star Resources",
+        "Gold",
+        "Gold Fields",
+        "Australia"
+      ],
+      "thesis": "Shares of Australia's largest gold miner, Northern Star Resources, climbed nearly 5% after the company said it is assessing an improved cash-and-stock takeover offer from South African rival Gold Fields.",
+      "title": "Northern Star shares rise nearly 5% as Gold Fields sweetens takeover bid"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-10-28T07:15:11.738978-04:00",
+  "signals": [
+    {
+      "id": "1e56d2cd-808f-4552-8c8f-b7d1de79703e",
+      "rank": 1,
+      "tags": [
+        "New Zealand",
+        "New Zealand dollar",
+        "Reserve Bank of New Zealand",
+        "Australian dollar"
+      ],
+      "thesis": "The Reserve Bank of New Zealand unexpectedly kept its policy rate on hold, defying economists' forecasts for an interest-rate hike. The decision sent the New Zealand dollar tumbling, posting its steepest drop against the Australian dollar since 2017.",
+      "title": "New Zealand dollar tumbles after RBNZ unexpectedly holds policy rate"
+    },
+    {
+      "id": "f07606e3-fcf8-4172-b746-1772ff15806c",
+      "rank": 2,
+      "tags": [
+        "Nvidia",
+        "AMD",
+        "Meta"
+      ],
+      "thesis": "Following reports that Nvidia, AMD, and Broadcom were eyeing up to $5 billion in Meta's $95 billion offering for AI infrastructure, Nvidia and AMD will invest $4 billion in Meta to deepen their AI partnership.",
+      "title": "Nvidia and AMD commit $4B to Meta's $95B AI capital raise"
+    },
+    {
+      "id": "a59317fa-e319-462f-8308-3ea78a004038",
+      "rank": 3,
+      "tags": [
+        "SK Hynix"
+      ],
+      "thesis": "After shelving plans for a U.S. IPO of its Solidigm memory unit amid market volatility last week, SK Hynix reported a stronger-than-expected seven-fold surge in third-quarter profit on AI hardware demand and unveiled an additional shareholder return program. The earnings beat and capital return announcement sent the South Korean chipmaker's shares soaring over 8%.",
+      "title": "SK Hynix posts seven-fold profit surge and unveils shareholder return plan"
+    },
+    {
+      "id": "56ef6af1-2924-4d36-b613-13fba329fe8c",
+      "rank": 4,
+      "tags": [
+        "Boeing",
+        "Boeing 737",
+        "Boeing 737 Max"
+      ],
+      "thesis": "Following recent FAA approval for its 737 Max 10, Boeing reported a third-quarter loss due to higher commercial-jet costs even as defense sales lifted total revenue 4% to $24.19 billion and 737 production progressed toward 47 jets a month. Shares slid after the plane maker reset investor expectations for free cash flow growth over the coming years.",
+      "title": "Boeing shares slide on free cash flow reset despite 4% revenue growth"
+    },
+    {
+      "id": "31ffb8cd-27be-4175-a152-47ae73c33f44",
+      "rank": 5,
+      "tags": [
+        "United Parcel Service"
+      ],
+      "thesis": "UPS beat third-quarter earnings and revenue estimates as shipping demand remained strong despite price increases. The courier raised its full-year guidance for a second consecutive quarter in anticipation of a strong holiday shipping season.",
+      "title": "UPS beats Q3 estimates and raises full-year sales outlook again"
+    }
+  ]
+}
