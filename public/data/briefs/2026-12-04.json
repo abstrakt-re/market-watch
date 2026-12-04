@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-04T07:19:34.320998-05:00",
+  "signals": [
+    {
+      "id": "9e209945-a718-4ec2-9a96-101f9ce5c259",
+      "rank": 1,
+      "tags": [
+        "OpenAI",
+        "SoftBank"
+      ],
+      "thesis": "A report that OpenAI is falling short of revenue goals and experiencing slowing growth reignited concerns over the durability of the artificial intelligence trade. The news sparked a tech-led slide in stocks and U.S. futures, left European equities steady, and sent shares of major OpenAI investor SoftBank down 7%.",
+      "title": "OpenAI revenue shortfall report sparks tech slide and 7% drop in SoftBank"
+    },
+    {
+      "id": "24bb9bfd-1f60-42bf-9698-54ff2602aae1",
+      "rank": 2,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "United States Senate",
+        "China",
+        "Donald Trump",
+        "Truth Social",
+        "S&P 500"
+      ],
+      "thesis": "Following earlier House testimony and Senate inquiries ahead of Thursday's public hearing, Nvidia CEO Jensen Huang faced bipartisan rebuke from U.S. senators over alleged AI chip smuggling to China and national security lapses tied to his affair, even as President Trump defended him on Truth Social. Despite the contentious hearing, the S&P 500 erased losses to steady and the Nasdaq 100 rallied after Huang finished testifying.",
+      "title": "Nvidia CEO Jensen Huang faces bipartisan Senate grilling as Nasdaq 100 rallies after testimony"
+    },
+    {
+      "id": "c2eb61c5-51bb-4eb1-a86a-367917ddedaa",
+      "rank": 3,
+      "tags": [
+        "Bitcoin"
+      ],
+      "thesis": "Following Thursday's drop to a two-year low on U.S. government encryption warnings, Bitcoin extended its losses on Friday to a 28-month low as U.S. tech companies also sounded the alarm over the need for more advanced encryption standards. The continued cryptocurrency selloff weighed on broader risk sentiment and left U.S. stocks mixed.",
+      "title": "Bitcoin extends slide to 28-month low on mounting encryption security warnings"
+    },
+    {
+      "id": "c1cba8bf-3521-441d-b3d4-615cb2300f62",
+      "rank": 4,
+      "tags": [
+        "Tesla",
+        "SpaceX",
+        "Robyn Denholm"
+      ],
+      "thesis": "Following earlier reports that SpaceX and Tesla were moving closer to a combination, sources told CNBC the companies are in \"heated negotiations\" and aiming to announce a merger by Christmas. However, Tesla Chair Robyn Denholm told the automaker's annual shareholders meeting that the two sides have not yet reached terms on a deal.",
+      "title": "Tesla and SpaceX target Christmas merger announcement, though Chair Denholm says no deal reached yet"
+    },
+    {
+      "id": "42525f62-f83a-406f-a420-623927dd3960",
+      "rank": 5,
+      "tags": [
+        "Donald Trump",
+        "Bipartisan American Affordability and Jobs Act",
+        "United States Congress"
+      ],
+      "thesis": "President Trump signed the Bipartisan American Affordability and Jobs Act into law to accelerate energy projects and streamline environmental reviews after the measure passed the Republican-controlled Congress with substantial Democratic support.",
+      "title": "Trump signs bipartisan permit reform law to speed energy projects"
+    }
+  ]
+}

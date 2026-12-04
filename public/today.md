@@ -1,18 +1,18 @@
-# Market Watch — 2026-12-03
+# Market Watch — 2026-12-04
 
-Updated: 2026-12-03T07:54:03.143990-05:00
+Updated: 2026-12-04T07:19:34.320998-05:00
 
-1. **Bitcoin plunges 11% to two-year low after NSA urges immediate post-quantum encryption upgrades**  
-   Following Anthropic's research identifying vulnerabilities in quantum-proof encryption standards, the NSA advised an immediate transition to post-quantum cryptography and the U.S. government warned of weaknesses in present-day encryption systems. The warnings sent Bitcoin plunging 11% to its lowest level since September 2024 on fears that AI or quantum advances could undermine cryptocurrency security, sparking a broader pullback from risk that pushed stocks lower and lifted bond prices.
+1. **OpenAI revenue shortfall report sparks tech slide and 7% drop in SoftBank**  
+   A report that OpenAI is falling short of revenue goals and experiencing slowing growth reignited concerns over the durability of the artificial intelligence trade. The news sparked a tech-led slide in stocks and U.S. futures, left European equities steady, and sent shares of major OpenAI investor SoftBank down 7%.
 
-2. **Nvidia scrutiny widens with Iran satellite report, accounting questions, and spy job-request testimony**  
-   Following initial congressional criticism of Nvidia CEO Jensen Huang over chip diversion and security lapses, CNBC reported that Nvidia chips helped train a Chinese satellite's AI that Iran subsequently used to target U.S. military bases. Meanwhile, Sens. Elizabeth Warren and Ron Wyden questioned whether Nvidia altered its accounting practices to conceal suspect chip sales tied to China smuggling, and House testimony from general counsel Tim Teter revealed the suspected Chinese spy had asked Huang for a job ahead of Huang's public Senate Banking Committee hearing on Thursday.
+2. **Nvidia CEO Jensen Huang faces bipartisan Senate grilling as Nasdaq 100 rallies after testimony**  
+   Following earlier House testimony and Senate inquiries ahead of Thursday's public hearing, Nvidia CEO Jensen Huang faced bipartisan rebuke from U.S. senators over alleged AI chip smuggling to China and national security lapses tied to his affair, even as President Trump defended him on Truth Social. Despite the contentious hearing, the S&P 500 erased losses to steady and the Nasdaq 100 rallied after Huang finished testifying.
 
-3. **Salesforce shares sink 10% on weak current-quarter forecast**  
-   Salesforce shares fell 10% after the company issued a disappointing earnings and revenue forecast for the current quarter, offsetting third-quarter results that beat top- and bottom-line expectations.
+3. **Bitcoin extends slide to 28-month low on mounting encryption security warnings**  
+   Following Thursday's drop to a two-year low on U.S. government encryption warnings, Bitcoin extended its losses on Friday to a 28-month low as U.S. tech companies also sounded the alarm over the need for more advanced encryption standards. The continued cryptocurrency selloff weighed on broader risk sentiment and left U.S. stocks mixed.
 
-4. **Snowflake jumps 10% on Q3 revenue beat, strong outlook, and Oracle cloud expansion**  
-   Snowflake shares rose 10% after the company beat third-quarter revenue expectations and issued a strong forecast while expanding its AI capabilities and bringing its software to the Oracle cloud.
+4. **Tesla and SpaceX target Christmas merger announcement, though Chair Denholm says no deal reached yet**  
+   Following earlier reports that SpaceX and Tesla were moving closer to a combination, sources told CNBC the companies are in "heated negotiations" and aiming to announce a merger by Christmas. However, Tesla Chair Robyn Denholm told the automaker's annual shareholders meeting that the two sides have not yet reached terms on a deal.
 
-5. **Northern Star shares rise nearly 5% as Gold Fields sweetens takeover bid**  
-   Shares of Australia's largest gold miner, Northern Star Resources, climbed nearly 5% after the company said it is assessing an improved cash-and-stock takeover offer from South African rival Gold Fields.
+5. **Trump signs bipartisan permit reform law to speed energy projects**  
+   President Trump signed the Bipartisan American Affordability and Jobs Act into law to accelerate energy projects and streamline environmental reviews after the measure passed the Republican-controlled Congress with substantial Democratic support.
