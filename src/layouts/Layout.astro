@@ -1,0 +1,55 @@
+---
+interface Props {
+  title?: string;
+}
+
+const { title = "Market Watch" } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="What’s worth watching today: a brief on tech, business and the economy.">
+    <meta name="theme-color" content="#f4f7f6">
+    <title>{title}</title>
+    <link rel="icon" href="https://avatars.githubusercontent.com/u/337943099?s=200&v=4">
+    <link rel="alternate" type="application/rss+xml" title="Market Watch: daily market signals" href={`${base}feed.xml`}>
+    <link rel="alternate" type="text/markdown" title="Today’s brief (markdown)" href={`${base}today.md`}>
+    <link rel="describedby" href={`${base}llms.txt`}>
+    <link rel="stylesheet" href={`${base}css/market-watch.css`}>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="masthead">
+        <div class="masthead-top">
+          <p class="eyebrow">Daily market signals</p>
+          <div class="masthead-links">
+            <a class="newsletter-link" href={`${base}subscribe.html`}>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+                <rect x="3" y="5.5" width="18" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="2.5"></rect>
+                <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.5"></path>
+              </svg>
+              <span>Newsletter</span>
+            </a>
+          </div>
+        </div>
+        <h1>Market Watch</h1>
+      </header>
+      <slot />
+      <footer class="market-watch-footer">
+        <p>
+          <a class="rss-link" href={`${base}feed.xml`}>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor"></circle>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" stroke-width="2.5"></path>
+            </svg>
+            <span>RSS</span>
+          </a>
+        </p>
+        <p class="footer-credit"><span>Market Watch is brought to you by Abstrakt Re</span> <span class="nowrap">(contact AT abstraktre.com).</span></p>
+      </footer>
+    </main>
+  </body>
+</html>
