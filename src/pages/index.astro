@@ -1,8 +1,28 @@
 ---
+import { getCollection } from "astro:content";
 import Layout from "../layouts/Layout.astro";
+
+// Entries come back in no set order. IDs are YYYY-MM-DD, so the largest is the latest.
+const briefs = await getCollection("briefs");
+const latest = briefs.sort((a, b) => b.id.localeCompare(a.id))[0];
+const signals = latest?.data.signals ?? [];
 ---
 <Layout>
   <section class="results" aria-label="Current market signals">
-    <p class="empty-state">No signals yet.</p>
+    {signals.length > 0 ? (
+      <ul class="signal-list">
+        {signals.map((signal) => (
+          <li>
+            <span class="signal-rank">{signal.rank}</span>
+            <div class="signal-body">
+              <p class="signal-title">{signal.title}</p>
+              <p class="signal-thesis">{signal.thesis}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="empty-state">No signals yet.</p>
+    )}
   </section>
 </Layout>
