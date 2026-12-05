@@ -43,7 +43,9 @@ const top = date ? signals[0] : undefined;
   previewDescription={top?.thesis}
   updated={shown?.brief.generated_at}
 >
-  {day && <Dateline slot="dateline" lang={lang} day={day} previous={previous} next={next} />}
+  {day && (
+    <Dateline slot="dateline" lang={lang} dates={dates} day={day} previous={previous} next={next} />
+  )}
   <section class="results" aria-label={text.results}>
     {signals.length > 0 ? (
       <>

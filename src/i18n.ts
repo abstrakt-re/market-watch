@@ -16,6 +16,10 @@ export const TEXT = {
     dates: "Briefs by date",
     previous: "Previous brief: ",
     next: "Next brief: ",
+    chooseDate: "Choose a date",
+    calendarKey: "Days in bold have a brief.",
+    // {date} is replaced with the day.
+    noBrief: "No brief for {date}.",
   },
   // Brackets here are half-width "()". Full-width "（）" carry a blank half that Chrome
   // trims and Safari doesn't, so spacing around them differed between browsers.
@@ -35,6 +39,9 @@ export const TEXT = {
     dates: "按日期浏览",
     previous: "上一期：",
     next: "下一期：",
+    chooseDate: "选择日期",
+    calendarKey: "粗体日期有简报。",
+    noBrief: "{date}无简报。",
   },
 };
 export type Lang = keyof typeof TEXT;
