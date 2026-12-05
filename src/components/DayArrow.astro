@@ -1,0 +1,33 @@
+---
+import { TEXT, formatDay, pageUrl, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+  direction: "previous" | "next";
+  // The day the arrow goes to. Without one there is no brief on that side, and the arrow is
+  // shown greyed out so the date beside it doesn't move.
+  date?: string;
+}
+const { lang, direction, date } = Astro.props;
+const chevron = direction === "previous" ? "M7 1 1 7l6 6" : "M1 1l6 6-6 6";
+---
+
+{date ? (
+  <a
+    class="day-arrow"
+    href={pageUrl(lang, `${date}/`)}
+    rel={direction === "previous" ? "prev" : "next"}
+    aria-label={TEXT[lang][direction] + formatDay(date, lang)}
+    title={TEXT[lang][direction] + formatDay(date, lang)}
+  >
+    <svg viewBox="0 0 8 14" width="8" height="14" aria-hidden="true" focusable="false">
+      <path d={chevron} fill="none" stroke="currentColor" stroke-width="2" />
+    </svg>
+  </a>
+) : (
+  <span class="day-arrow" aria-hidden="true">
+    <svg viewBox="0 0 8 14" width="8" height="14" focusable="false">
+      <path d={chevron} fill="none" stroke="currentColor" stroke-width="2" />
+    </svg>
+  </span>
+)}

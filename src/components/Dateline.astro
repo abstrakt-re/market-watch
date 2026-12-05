@@ -1,0 +1,24 @@
+---
+import DayArrow from "./DayArrow.astro";
+import DatePicker from "./DatePicker.tsx";
+import { TEXT, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+  // Every published day, the brief's day, and the published days on either side of it, all
+  // as YYYY-MM-DD.
+  dates: string[];
+  day: string;
+  previous?: string;
+  next?: string;
+}
+const { lang, dates, day, previous, next } = Astro.props;
+---
+
+<nav class="day-nav" aria-label={TEXT[lang].dates}>
+  <DayArrow lang={lang} direction="previous" date={previous} />
+  {/* Rendered into the HTML at build time, then made clickable in the browser once the page
+      has loaded (client:idle). */}
+  <DatePicker client:idle lang={lang} dates={dates} day={day} />
+  <DayArrow lang={lang} direction="next" date={next} />
+</nav>

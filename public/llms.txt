@@ -13,3 +13,13 @@
 - [Email newsletter sign-up](https://abstraktre.com/market-watch/subscribe.html)
 
 Prefer markdown or RSS over HTML: they carry the same brief, without the page layout.
+
+## Archive
+
+Every brief since 2026-10-19 has a page and a JSON file named by its date, YYYY-MM-DD. Weekends and holidays have none.
+
+- [A day's brief (JSON)](https://abstraktre.com/market-watch/data/briefs/2026-12-04.json): `data/briefs/YYYY-MM-DD.json`, and `YYYY-MM-DD.zh.json` for the Simplified Chinese translation when one was published
+- [A day's human page](https://abstraktre.com/market-watch/2026-12-04/): `YYYY-MM-DD/`, and `zh/YYYY-MM-DD/` in Simplified Chinese
+- [Sitemap](https://abstraktre.com/market-watch/sitemap-index.xml): every page, so every published date
+
+For past days, prefer the JSON files over HTML.

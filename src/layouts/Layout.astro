@@ -1,15 +1,37 @@
 ---
-import { TEXT, type Lang, formatUpdated } from "../i18n";
+import { TEXT, type Lang, formatUpdated, pageUrl } from "../i18n";
 interface Props {
   title?: string;
   lang: Lang;
+  // This page's path after the language's root: "" for the home page, "2026-11-13/" for a
+  // date page.
+  path?: string;
+  // A summary for search results, and for link previews unless previewDescription is given.
+  // Defaults to the site's tagline.
+  description?: string;
+  // A link preview's bold title and the text under it, when they should differ from the tab
+  // title and the search summary.
+  previewTitle?: string;
+  previewDescription?: string;
   updated?: Date;
 }
 
-const { lang, title = "Market Watch", updated } = Astro.props;
+const {
+  lang,
+  path = "",
+  title = "Market Watch",
+  description,
+  previewTitle,
+  previewDescription,
+  updated,
+} = Astro.props;
 const base = import.meta.env.BASE_URL;
 const text = TEXT[lang];
-const pages = { en: base, zh: `${base}zh/` };
+// This page in each language.
+const pages = { en: pageUrl("en", path), zh: pageUrl("zh", path) };
+// This page's full address.
+const url = new URL(pages[lang], Astro.site).href;
+const summary = description ?? text.description;
 ---
 
 <!doctype html>
@@ -17,26 +39,43 @@ const pages = { en: base, zh: `${base}zh/` };
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="What’s worth watching today: a brief on tech, business and the economy."
-    />
+    <meta name="description" content={summary} />
     <meta name="theme-color" content="#f4f7f6" />
     <title>{title}</title>
+    <link rel="canonical" href={url} />
     <link rel="icon" href="https://avatars.githubusercontent.com/u/337943099?s=200&v=4" />
+    {/* What chat apps and social sites show for a shared link (Open Graph). */}
+    <meta property="og:site_name" content="Market Watch" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={url} />
+    <meta property="og:title" content={previewTitle ?? title} />
+    <meta property="og:description" content={previewDescription ?? summary} />
+    <meta property="og:locale" content={text.ogLocale} />
+    <meta
+      property="og:image"
+      content="https://avatars.githubusercontent.com/u/337943099?s=400&v=4"
+    />
+    <meta property="og:image:width" content="400" />
+    <meta property="og:image:height" content="400" />
+    <meta property="og:image:alt" content="Abstrakt Re" />
+    <meta name="twitter:card" content="summary" />
     <link
       rel="alternate"
       type="application/rss+xml"
       title="Market Watch: daily market signals"
       href={`${base}feed.xml`}
     />
-    <link
-      rel="alternate"
-      type="text/markdown"
-      title="Today’s brief (markdown)"
-      href={`${base}today.md`}
-    />
+    {/* today.md is the latest brief, so only the home pages offer it. */}
+    {path === "" && (
+      <link
+        rel="alternate"
+        type="text/markdown"
+        title="Today’s brief (markdown)"
+        href={`${base}today.md`}
+      />
+    )}
     <link rel="describedby" href={`${base}llms.txt`} />
+    <link rel="sitemap" href={`${base}sitemap-index.xml`} />
     <link rel="stylesheet" href={`${base}css/market-watch.css`} />
     <link rel="alternate" hreflang="en" href={new URL(pages.en, Astro.site)} />
     <link rel="alternate" hreflang="zh-Hans" href={new URL(pages.zh, Astro.site)} />
@@ -50,46 +89,47 @@ const pages = { en: base, zh: `${base}zh/` };
   </head>
   <body>
     <main class="page-shell">
+      <div class="utility-bar">
+        <nav class="language-toggle" aria-label="Language">
+          <a
+            href={pages.en}
+            hreflang="en"
+            lang="en"
+            aria-current={lang === "en" ? "page" : undefined}
+          >
+            EN
+          </a>
+          <span aria-hidden="true">/</span>
+          <a
+            href={pages.zh}
+            hreflang="zh-Hans"
+            lang="zh-Hans"
+            aria-current={lang === "zh" ? "page" : undefined}
+          >
+            中文
+          </a>
+        </nav>
+        <a class="newsletter-link" href={`${base}subscribe.html`}>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+            <rect
+              x="3"
+              y="5.5"
+              width="18"
+              height="13"
+              rx="1.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+            ></rect>
+            <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.5"></path>
+          </svg>
+          <span>{text.newsletter}</span>
+        </a>
+      </div>
       <header class="masthead">
         <div class="masthead-top">
           <p class="eyebrow">{text.eyebrow}</p>
-          <div class="masthead-links">
-            <nav class="language-toggle" aria-label="Language">
-              <a
-                href={pages.en}
-                hreflang="en"
-                lang="en"
-                aria-current={lang === "en" ? "page" : undefined}
-              >
-                EN
-              </a>
-              <span aria-hidden="true">/</span>
-              <a
-                href={pages.zh}
-                hreflang="zh-Hans"
-                lang="zh-Hans"
-                aria-current={lang === "zh" ? "page" : undefined}
-              >
-                中文
-              </a>
-            </nav>
-            <a class="newsletter-link" href={`${base}subscribe.html`}>
-              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
-                <rect
-                  x="3"
-                  y="5.5"
-                  width="18"
-                  height="13"
-                  rx="1.5"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                ></rect>
-                <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.5"></path>
-              </svg>
-              <span>{text.newsletter}</span>
-            </a>
-          </div>
+          <slot name="dateline" />
         </div>
         <h1>Market Watch</h1>
       </header>
