@@ -31,7 +31,20 @@ The English and Chinese pages link to each other with `EN / 中文`, and old `?l
 
 Add the live site URL or `feed.xml` to a feed reader to subscribe. Each RSS item is one signal. To get the brief by email instead, use the **Newsletter** link at the top of the page.
 
-Agents: start at [`llms.txt`](https://abstraktre.com/market-watch/llms.txt), then fetch markdown or RSS. They carry the same brief as the page, without the page layout.
+Agents: start at [`llms.txt`](https://abstraktre.com/market-watch/llms.txt), then fetch markdown or RSS. They carry the same brief as the page, without the page layout. For past days, fetch the JSON below.
+
+## Past briefs
+
+Every brief since October 19, 2026 has its own page. The arrows beside the date step to the previous and next brief, and clicking the date opens a calendar. Weekends and holidays have no brief.
+
+| Past brief | URL |
+| --- | --- |
+| Web | https://abstraktre.com/market-watch/YYYY-MM-DD/ |
+| Web (Simplified Chinese) | https://abstraktre.com/market-watch/zh/YYYY-MM-DD/ |
+| JSON | https://abstraktre.com/market-watch/data/briefs/YYYY-MM-DD.json |
+| JSON (Simplified Chinese) | https://abstraktre.com/market-watch/data/briefs/YYYY-MM-DD.zh.json |
+
+A Chinese file exists for each day whose translation was published; on other days the Chinese page shows English. The [sitemap](https://abstraktre.com/market-watch/sitemap-index.xml) lists every page.
 
 ## Disclaimer
 
