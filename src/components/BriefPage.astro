@@ -22,12 +22,25 @@ const signals = shown?.brief.signals ?? [];
 const index = day ? dates.indexOf(day) : -1;
 const previous = index > 0 ? dates[index - 1] : undefined;
 const next = index >= 0 ? dates[index + 1] : undefined;
+
+// On a date page, search results list every headline, so a searcher sees all the day covers,
+// and a shared link previews the top signal: its headline and the thesis under it. The home
+// page changes every day, and link previews are cached, so it keeps the site's own title and
+// tagline.
+const headlines =
+  date && signals.length > 0
+    ? signals.map((signal) => signal.title).join(text.listSeparator)
+    : undefined;
+const top = date ? signals[0] : undefined;
 ---
 
 <Layout
   lang={lang}
   path={date ? `${date}/` : ""}
-  title={date ? `${formatDay(date, lang)} | Market Watch` : undefined}
+  title={date ? `${formatDay(date, lang, "short")} | Market Watch` : undefined}
+  description={headlines}
+  previewTitle={top?.title}
+  previewDescription={top?.thesis}
   updated={shown?.brief.generated_at}
 >
   {day && <Dateline slot="dateline" lang={lang} day={day} previous={previous} next={next} />}

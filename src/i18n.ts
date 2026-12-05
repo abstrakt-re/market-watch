@@ -1,6 +1,10 @@
 export const TEXT = {
   en: {
     htmlLang: "en",
+    ogLocale: "en_US",
+    description: "What’s worth watching today: a brief on tech, business and the economy.",
+    // Between the day's headlines in its search summary.
+    listSeparator: "; ",
     eyebrow: "Daily market signals",
     newsletter: "Newsletter",
     rss: "RSS",
@@ -17,6 +21,9 @@ export const TEXT = {
   // trims and Safari doesn't, so spacing around them differed between browsers.
   zh: {
     htmlLang: "zh-Hans",
+    ogLocale: "zh_CN",
+    description: "今日值得关注：科技、商业与经济简报。",
+    listSeparator: "；",
     eyebrow: "每日市场信号",
     newsletter: "英文邮件订阅",
     rss: "RSS (英文)",

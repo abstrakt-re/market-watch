@@ -6,14 +6,32 @@ interface Props {
   // This page's path after the language's root: "" for the home page, "2026-11-13/" for a
   // date page.
   path?: string;
+  // A summary for search results, and for link previews unless previewDescription is given.
+  // Defaults to the site's tagline.
+  description?: string;
+  // A link preview's bold title and the text under it, when they should differ from the tab
+  // title and the search summary.
+  previewTitle?: string;
+  previewDescription?: string;
   updated?: Date;
 }
 
-const { lang, path = "", title = "Market Watch", updated } = Astro.props;
+const {
+  lang,
+  path = "",
+  title = "Market Watch",
+  description,
+  previewTitle,
+  previewDescription,
+  updated,
+} = Astro.props;
 const base = import.meta.env.BASE_URL;
 const text = TEXT[lang];
 // This page in each language.
 const pages = { en: pageUrl("en", path), zh: pageUrl("zh", path) };
+// This page's full address.
+const url = new URL(pages[lang], Astro.site).href;
+const summary = description ?? text.description;
 ---
 
 <!doctype html>
@@ -21,25 +39,41 @@ const pages = { en: pageUrl("en", path), zh: pageUrl("zh", path) };
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="What’s worth watching today: a brief on tech, business and the economy."
-    />
+    <meta name="description" content={summary} />
     <meta name="theme-color" content="#f4f7f6" />
     <title>{title}</title>
+    <link rel="canonical" href={url} />
     <link rel="icon" href="https://avatars.githubusercontent.com/u/337943099?s=200&v=4" />
+    {/* What chat apps and social sites show for a shared link (Open Graph). */}
+    <meta property="og:site_name" content="Market Watch" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={url} />
+    <meta property="og:title" content={previewTitle ?? title} />
+    <meta property="og:description" content={previewDescription ?? summary} />
+    <meta property="og:locale" content={text.ogLocale} />
+    <meta
+      property="og:image"
+      content="https://avatars.githubusercontent.com/u/337943099?s=400&v=4"
+    />
+    <meta property="og:image:width" content="400" />
+    <meta property="og:image:height" content="400" />
+    <meta property="og:image:alt" content="Abstrakt Re" />
+    <meta name="twitter:card" content="summary" />
     <link
       rel="alternate"
       type="application/rss+xml"
       title="Market Watch: daily market signals"
       href={`${base}feed.xml`}
     />
-    <link
-      rel="alternate"
-      type="text/markdown"
-      title="Today’s brief (markdown)"
-      href={`${base}today.md`}
-    />
+    {/* today.md is the latest brief, so only the home pages offer it. */}
+    {path === "" && (
+      <link
+        rel="alternate"
+        type="text/markdown"
+        title="Today’s brief (markdown)"
+        href={`${base}today.md`}
+      />
+    )}
     <link rel="describedby" href={`${base}llms.txt`} />
     <link rel="stylesheet" href={`${base}css/market-watch.css`} />
     <link rel="alternate" hreflang="en" href={new URL(pages.en, Astro.site)} />
