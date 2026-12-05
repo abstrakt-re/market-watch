@@ -9,6 +9,9 @@ export const TEXT = {
     results: "Market signals",
     empty: "No signals yet.",
     updated: "Last updated: ",
+    dates: "Briefs by date",
+    previous: "Previous brief: ",
+    next: "Next brief: ",
   },
   // Brackets here are half-width "()". Full-width "（）" carry a blank half that Chrome
   // trims and Safari doesn't, so spacing around them differed between browsers.
@@ -22,6 +25,9 @@ export const TEXT = {
     results: "市场信号",
     empty: "暂无消息。",
     updated: "最后更新：",
+    dates: "按日期浏览",
+    previous: "上一期：",
+    next: "下一期：",
   },
 };
 export type Lang = keyof typeof TEXT;
@@ -36,13 +42,24 @@ export function pageUrl(lang: Lang, path = ""): string {
 // A brief's date is a calendar day, not a moment, so it is read and shown in UTC. In any
 // other zone, midnight UTC can fall on the day before.
 const DAY_FORMAT = {
-  en: new Intl.DateTimeFormat("en-US", {
+  // For titles and screen readers: "Friday, November 13, 2026".
+  long: new Intl.DateTimeFormat("en-US", {
     weekday: "long",
     month: "long",
     day: "numeric",
     year: "numeric",
     timeZone: "UTC",
   }),
+  // For the dateline: "Fri, Nov 13, 2026" is 16 or 17 characters every day, where the long
+  // form runs from 21 to 29.
+  short: new Intl.DateTimeFormat("en-US", {
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  }),
+  // Chinese is about the same length every day already: "2026年11月13日星期五".
   zh: new Intl.DateTimeFormat("zh-CN", {
     year: "numeric",
     month: "long",
@@ -52,9 +69,10 @@ const DAY_FORMAT = {
   }),
 };
 
-// "2026-11-13" becomes "Friday, November 13, 2026" or "2026年11月13日星期五".
-export function formatDay(date: string, lang: Lang): string {
-  return DAY_FORMAT[lang].format(new Date(`${date}T00:00:00Z`));
+// "2026-11-13" as a day in the page's language. English has a long and a short form.
+export function formatDay(date: string, lang: Lang, length: "long" | "short" = "long"): string {
+  const format = lang === "zh" ? DAY_FORMAT.zh : DAY_FORMAT[length];
+  return format.format(new Date(`${date}T00:00:00Z`));
 }
 
 // Shown in Eastern time, whatever time zone the build machine uses.

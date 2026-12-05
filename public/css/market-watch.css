@@ -70,6 +70,37 @@ body {
   gap: 6px 16px;
 }
 
+/* The brief's date, between arrows to the previous and next brief. */
+.day-nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  /* Each arrow's box is wider than its 8px chevron. Pulling the boxes out lines the chevrons
+     up with the column edges, like the links above. */
+  margin-inline: -8px;
+}
+
+/* A 24px tap target. The negative margins keep it from making the line taller. */
+.day-arrow {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-block: -5px;
+  color: var(--muted);
+}
+
+a.day-arrow:hover {
+  color: var(--ink);
+}
+
+/* No brief on that side. */
+span.day-arrow {
+  color: var(--line);
+}
+
 .eyebrow,
 .brief-date,
 .market-watch-footer p,

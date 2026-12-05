@@ -1,0 +1,21 @@
+---
+import DayArrow from "./DayArrow.astro";
+import { TEXT, formatDay, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+  // The brief's day and the published days on either side of it, as YYYY-MM-DD.
+  day: string;
+  previous?: string;
+  next?: string;
+}
+const { lang, day, previous, next } = Astro.props;
+---
+
+<nav class="day-nav" aria-label={TEXT[lang].dates}>
+  <DayArrow lang={lang} direction="previous" date={previous} />
+  <time class="brief-date" datetime={day}>
+    {formatDay(day, lang, "short")}
+  </time>
+  <DayArrow lang={lang} direction="next" date={next} />
+</nav>
