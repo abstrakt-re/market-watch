@@ -1,11 +1,12 @@
 ---
-import { TEXT, type Lang } from "../i18n";
+import { TEXT, type Lang, formatUpdated } from "../i18n";
 interface Props {
   title?: string;
   lang: Lang;
+  updated?: Date;
 }
 
-const { lang, title = "Market Watch" } = Astro.props;
+const { lang, title = "Market Watch", updated } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const text = TEXT[lang];
 const pages = { en: base, zh: `${base}zh/` };
@@ -94,6 +95,12 @@ const pages = { en: base, zh: `${base}zh/` };
       </header>
       <slot />
       <footer class="market-watch-footer">
+        {updated && (
+          <p>
+            {text.updated}
+            <time datetime={updated.toISOString()}>{formatUpdated(updated, lang)}</time>
+          </p>
+        )}
         <p>
           <a class="rss-link" href={`${base}feed.xml`}>
             <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">

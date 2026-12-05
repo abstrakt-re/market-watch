@@ -26,7 +26,7 @@ if (lang === "zh" && latest) {
 const signals = brief?.signals ?? [];
 ---
 
-<Layout lang={lang}>
+<Layout lang={lang} updated={latest?.data.generated_at}>
   <section class="results" aria-label={text.results}>
     {signals.length > 0 ? (
       <>
