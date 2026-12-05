@@ -1,0 +1,14 @@
+---
+import BriefPage from "../../components/BriefPage.astro";
+import { briefDates } from "../../briefs";
+
+// One page per published day: /market-watch/zh/2026-11-13/.
+export async function getStaticPaths() {
+  const dates = await briefDates();
+  return dates.map((date) => ({ params: { date } }));
+}
+
+const { date } = Astro.params;
+---
+
+<BriefPage lang="zh" date={date} />
