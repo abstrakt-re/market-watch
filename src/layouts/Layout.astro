@@ -1,0 +1,125 @@
+---
+import { TEXT, type Lang, formatUpdated } from "../i18n";
+interface Props {
+  title?: string;
+  lang: Lang;
+  updated?: Date;
+}
+
+const { lang, title = "Market Watch", updated } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const text = TEXT[lang];
+const pages = { en: base, zh: `${base}zh/` };
+---
+
+<!doctype html>
+<html lang={text.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="What’s worth watching today: a brief on tech, business and the economy."
+    />
+    <meta name="theme-color" content="#f4f7f6" />
+    <title>{title}</title>
+    <link rel="icon" href="https://avatars.githubusercontent.com/u/337943099?s=200&v=4" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Market Watch: daily market signals"
+      href={`${base}feed.xml`}
+    />
+    <link
+      rel="alternate"
+      type="text/markdown"
+      title="Today’s brief (markdown)"
+      href={`${base}today.md`}
+    />
+    <link rel="describedby" href={`${base}llms.txt`} />
+    <link rel="stylesheet" href={`${base}css/market-watch.css`} />
+    <link rel="alternate" hreflang="en" href={new URL(pages.en, Astro.site)} />
+    <link rel="alternate" hreflang="zh-Hans" href={new URL(pages.zh, Astro.site)} />
+    <link rel="alternate" hreflang="x-default" href={new URL(pages.en, Astro.site)} />
+    {lang === "en" && <script is:inline define:vars={{ zhPage: pages.zh }}>
+      // Old links used ?lang=zh. Send them to the Chinese page.
+      if (new URLSearchParams(location.search).get("lang") === "zh") {
+        location.replace(zhPage);
+      }
+    </script>}
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="masthead">
+        <div class="masthead-top">
+          <p class="eyebrow">{text.eyebrow}</p>
+          <div class="masthead-links">
+            <nav class="language-toggle" aria-label="Language">
+              <a
+                href={pages.en}
+                hreflang="en"
+                lang="en"
+                aria-current={lang === "en" ? "page" : undefined}
+              >
+                EN
+              </a>
+              <span aria-hidden="true">/</span>
+              <a
+                href={pages.zh}
+                hreflang="zh-Hans"
+                lang="zh-Hans"
+                aria-current={lang === "zh" ? "page" : undefined}
+              >
+                中文
+              </a>
+            </nav>
+            <a class="newsletter-link" href={`${base}subscribe.html`}>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+                <rect
+                  x="3"
+                  y="5.5"
+                  width="18"
+                  height="13"
+                  rx="1.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                ></rect>
+                <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.5"></path>
+              </svg>
+              <span>{text.newsletter}</span>
+            </a>
+          </div>
+        </div>
+        <h1>Market Watch</h1>
+      </header>
+      <slot />
+      <footer class="market-watch-footer">
+        {updated && (
+          <p>
+            {text.updated}
+            <time datetime={updated.toISOString()}>{formatUpdated(updated, lang)}</time>
+          </p>
+        )}
+        <p>
+          <a class="rss-link" href={`${base}feed.xml`}>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor"></circle>
+              <path
+                d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              ></path>
+            </svg>
+            <span>{text.rss}</span>
+          </a>
+        </p>
+        <p class="footer-credit">
+          <span>{text.credit}</span> <span class="nowrap">{text.contact}</span>
+          {lang === "zh" && <span>中文内容由 AI 从英文翻译，如有出入，以英文原文为准。</span>}
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

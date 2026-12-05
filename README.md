@@ -20,18 +20,18 @@ One brief, published wherever you read:
 | Channel | URL |
 | --- | --- |
 | Web | https://abstraktre.com/market-watch/ |
-| Web (Simplified Chinese) | https://abstraktre.com/market-watch/?lang=zh |
+| Web (Simplified Chinese) | https://abstraktre.com/market-watch/zh/ |
 | RSS | https://abstraktre.com/market-watch/feed.xml |
 | Markdown (today) | https://abstraktre.com/market-watch/today.md |
 | JSON (today) | https://abstraktre.com/market-watch/data/market-watch.json |
 | JSON (today, Simplified Chinese) | https://abstraktre.com/market-watch/data/market-watch.zh.json |
 | Email | [Sign up](https://abstraktre.com/market-watch/subscribe.html) |
 
-The web page has an `EN / 中文` toggle. The Chinese brief is an AI translation of the English one; when today's translation is not ready, the page shows English. RSS, markdown and email are English only.
+The English and Chinese pages link to each other with `EN / 中文`, and old `?lang=zh` links still open the Chinese page. The Chinese brief is an AI translation of the English one; when today's translation is not ready, the Chinese page shows English. RSS, markdown and email are English only.
 
 Add the live site URL or `feed.xml` to a feed reader to subscribe. Each RSS item is one signal. To get the brief by email instead, use the **Newsletter** link at the top of the page.
 
-Agents: start at [`llms.txt`](https://abstraktre.com/market-watch/llms.txt), then fetch markdown or RSS, not the HTML. The HTML page loads JSON in the browser.
+Agents: start at [`llms.txt`](https://abstraktre.com/market-watch/llms.txt), then fetch markdown or RSS. They carry the same brief as the page, without the page layout.
 
 ## Disclaimer
 

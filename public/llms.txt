@@ -9,6 +9,7 @@
 - [Today (JSON, Simplified Chinese translation)](https://abstraktre.com/market-watch/data/market-watch.zh.json)
 - [RSS](https://abstraktre.com/market-watch/feed.xml)
 - [Human page](https://abstraktre.com/market-watch/)
+- [Human page (Simplified Chinese translation)](https://abstraktre.com/market-watch/zh/)
 - [Email newsletter sign-up](https://abstraktre.com/market-watch/subscribe.html)
 
-Prefer markdown or RSS over HTML. HTML is rendered with JavaScript.
+Prefer markdown or RSS over HTML: they carry the same brief, without the page layout.
