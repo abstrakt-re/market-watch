@@ -24,4 +24,13 @@ const briefs = defineCollection({
   schema: brief,
 });
 
-export const collections = { briefs };
+const briefsZh = defineCollection({
+  loader: glob({
+    pattern: "????-??-??.zh.json",
+    base: "./public/data/briefs",
+    generateId: ({ entry }) => entry.replace(".zh.json", ""),
+  }),
+  schema: brief,
+});
+
+export const collections = { briefs, briefsZh };

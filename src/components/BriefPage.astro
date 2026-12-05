@@ -1,0 +1,50 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import Layout from "../layouts/Layout.astro";
+import { TEXT, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const text = TEXT[lang];
+
+// Entries come back in no set order. IDs are YYYY-MM-DD, so the largest is the latest.
+const briefs = await getCollection("briefs");
+const latest = briefs.sort((a, b) => b.id.localeCompare(a.id))[0];
+
+let brief = latest?.data;
+let englishFallback = false;
+if (lang === "zh" && latest) {
+  const chinese = await getEntry("briefsZh", latest.id);
+  if (chinese && chinese.data.generated_at.getTime() === latest.data.generated_at.getTime()) {
+    brief = chinese.data;
+  } else {
+    englishFallback = true;
+  }
+}
+const signals = brief?.signals ?? [];
+---
+
+<Layout lang={lang}>
+  <section class="results" aria-label={text.results}>
+    {signals.length > 0 ? (
+      <>
+        {englishFallback && <p class="language-note">今日中文版尚未更新，以下为英文原文。</p>}
+        <ul class="signal-list" lang={englishFallback ? "en" : undefined}>
+          {signals.map((signal) => (
+            <li>
+              <span class="signal-rank">{signal.rank}</span>
+              <div class="signal-body">
+                <p class="signal-title">{signal.title}</p>
+                <p class="signal-thesis">{signal.thesis}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </>
+    ) : (
+      <p class="empty-state">{text.empty}</p>
+    )}
+  </section>
+</Layout>
