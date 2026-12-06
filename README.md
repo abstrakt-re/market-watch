@@ -27,7 +27,7 @@ One brief, published wherever you read:
 | JSON (today, Simplified Chinese) | https://abstraktre.com/market-watch/data/market-watch.zh.json |
 | Email | [Sign up](https://abstraktre.com/market-watch/subscribe.html) |
 
-The English and Chinese pages link to each other with `EN / 中文`. The Chinese brief is an AI translation of the English one, and falls back to English brief when translation is not ready. RSS, markdown and email are English only.
+The English and Chinese pages link to each other with `EN / 中文`. The Chinese brief is an AI translation of the English one, and falls back to the English brief when translation is not ready. RSS, markdown and email are English only.
 
 Add the live site URL or `feed.xml` to a feed reader to subscribe. Each RSS item is one signal. To get the brief by email instead, use the **Newsletter** link at the top of the page.
 
@@ -50,7 +50,7 @@ The arrows beside the date step to the previous and next brief, and clicking the
 
 The **Search** link at the top of every page searches every past brief through title, explanation or tags, in English or Chinese. Results are newest first, and each opens its day's brief at that signal. **Show on calendar** marks the days with a match.
 
-Each signal lists its tags: the companies, people, places and topics it is about. Clicking a tag lists all historical signal with that tag.
+Each signal lists its tags: the companies, people, places and topics it is about. Clicking a tag lists all historical signals with that tag.
 
 | Search | URL |
 | --- | --- |
