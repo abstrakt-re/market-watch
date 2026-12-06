@@ -176,12 +176,18 @@ span.day-arrow {
   font-size: inherit;
 }
 
+/* "No brief for …". The footer is always there, empty until a reader picks a day without a
+   brief, so the gap above it comes only with the text. */
 .calendar-panel .rdp-footer {
   max-width: calc(7 * var(--rdp-day-width));
-  margin-top: 8px;
   color: var(--body);
   font-size: 0.8125rem;
   line-height: 1.4;
+}
+
+.calendar-panel .rdp-footer span:not(:empty) {
+  display: block;
+  margin-top: 8px;
 }
 
 .eyebrow,
@@ -322,11 +328,8 @@ h1 a:hover {
   text-transform: uppercase;
 }
 
-/* Each dot follows its tag and never wraps away from it, so a wrapped line starts with a tag. */
-.signal-tags li {
-  white-space: nowrap;
-}
-
+/* Each dot ends its tag. Every tag is a flex item that wraps to the next line whole, so a line
+   always starts with a tag, and a tag too long for one line breaks inside itself. */
 .signal-tags li:not(:last-child)::after {
   margin: 0 8px;
   color: var(--line);
@@ -385,10 +388,64 @@ h1 a:hover {
   box-shadow: 0 0 0 1px var(--ink);
 }
 
+/* The result count, and beside it the button that opens the calendar of matches. */
+.search-summary {
+  /* The calendar opens below this row, from its left edge. */
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  margin-top: 16px;
+}
+
 .search-status {
-  margin: 16px 0 0;
+  margin: 0;
   color: var(--muted);
   font-size: 0.9375rem;
+}
+
+.calendar-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  background: none;
+  font: inherit;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+
+.calendar-button svg {
+  color: var(--accent);
+}
+
+.calendar-button:hover {
+  color: var(--ink);
+}
+
+.search-summary .calendar-panel {
+  right: auto;
+  left: 0;
+}
+
+/* A dot under each day with a match. */
+.calendar-panel .rdp-day_button {
+  position: relative;
+}
+
+.calendar-panel .rdp-day.match .rdp-day_button::after {
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  content: "";
+  background: var(--accent);
+  transform: translateX(-50%);
 }
 
 /* The tag being searched for, and a button that clears it. */
@@ -426,8 +483,9 @@ h1 a:hover {
   color: var(--ink);
 }
 
+/* 12px here plus the summary row's 16px keeps 28px under the box. */
 .search-popular {
-  margin-top: 28px;
+  margin-top: 12px;
 }
 
 .search-popular-label {

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { SearchEntry } from "../briefs";
 import { TEXT, formatDay, pageUrl, searchUrl, type Lang } from "../i18n";
+import MatchCalendar from "./MatchCalendar";
 
 interface Props {
   lang: Lang;
@@ -87,6 +88,24 @@ export default function Search({ lang }: Props) {
     return entries.filter((_, i) => words.every((word) => haystacks[i]?.includes(word)));
   }, [entries, haystacks, query]);
 
+  // Every published day, oldest first, for the calendar.
+  const dates = useMemo(
+    () => (Array.isArray(entries) ? [...new Set(entries.map((entry) => entry.date))].sort() : []),
+    [entries],
+  );
+
+  // Each day with a match and its top match. Results are newest first and by rank, so the
+  // first result of a day is its top match.
+  const matches = useMemo(() => {
+    const byDay = new Map<string, SearchEntry>();
+    for (const entry of results) {
+      if (!byDay.has(entry.date)) {
+        byDay.set(entry.date, entry);
+      }
+    }
+    return byDay;
+  }, [results]);
+
   // The tags used most, for a reader who hasn't searched yet.
   const popular = useMemo(() => {
     const counts = new Map<string, number>();
@@ -144,8 +163,7 @@ export default function Search({ lang }: Props) {
   } else if (results.length === 0) {
     status = text.noMatch(query.tag ?? query.text.trim());
   } else {
-    const days = new Set(results.map((entry) => entry.date)).size;
-    status = text.found(results.length, days);
+    status = text.found(results.length, matches.size);
   }
 
   return (
@@ -176,10 +194,21 @@ export default function Search({ lang }: Props) {
         </p>
       )}
 
-      <p className="search-status" aria-live="polite">
-        {status}
-        {results.length > SHOWN && ` ${text.showingNewest(SHOWN)}`}
-      </p>
+      <div className="search-summary">
+        <p className="search-status" aria-live="polite">
+          {status}
+          {results.length > SHOWN && ` ${text.showingNewest(SHOWN)}`}
+        </p>
+        {/* A new search closes the calendar: the key makes React start it afresh. */}
+        {results.length > 0 && (
+          <MatchCalendar
+            key={query.tag ?? query.text}
+            lang={lang}
+            dates={dates}
+            matches={matches}
+          />
+        )}
+      </div>
 
       {!searching && popular.length > 0 && (
         <div className="search-popular">
