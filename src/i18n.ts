@@ -21,6 +21,17 @@ export const TEXT = {
     calendarKey: "Days in bold have a brief.",
     // {date} is replaced with the day.
     noBrief: "No brief for {date}.",
+    search: "Search",
+    searchPlaceholder: "Search signals: Nvidia, Treasury…",
+    popularTags: "Popular tags",
+    loading: "Loading…",
+    searchUnavailable: "Search is unavailable right now.",
+    tag: "Tag",
+    clearTag: "Clear tag",
+    found: (signals: number, days: number) =>
+      `${signals} ${signals === 1 ? "signal" : "signals"} on ${days} ${days === 1 ? "day" : "days"}`,
+    noMatch: (query: string) => `No signals match “${query}”.`,
+    showingNewest: (shown: number) => `Showing the newest ${shown}. Add words to narrow it down.`,
   },
   // Brackets here are half-width "()". Full-width "（）" carry a blank half that Chrome
   // trims and Safari doesn't, so spacing around them differed between browsers.
@@ -44,6 +55,16 @@ export const TEXT = {
     chooseDate: "选择日期",
     calendarKey: "粗体日期有简报。",
     noBrief: "{date}无简报。",
+    search: "搜索",
+    searchPlaceholder: "搜索消息：Nvidia, Treasury…",
+    popularTags: "常见标签",
+    loading: "加载中…",
+    searchUnavailable: "搜索暂时无法使用。",
+    tag: "标签",
+    clearTag: "清除标签",
+    found: (signals: number, days: number) => `共 ${signals} 条消息，涉及 ${days} 天`,
+    noMatch: (query: string) => `没有与“${query}”相关的消息。`,
+    showingNewest: (shown: number) => `仅显示最新的 ${shown} 条，可添加关键词缩小范围。`,
   },
 };
 export type Lang = keyof typeof TEXT;
