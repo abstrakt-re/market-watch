@@ -22,4 +22,11 @@ Every brief since 2026-10-19 has a page and a JSON file named by its date, YYYY-
 - [A day's human page](https://abstraktre.com/market-watch/2026-12-04/): `YYYY-MM-DD/`, and `zh/YYYY-MM-DD/` in Simplified Chinese
 - [Sitemap](https://abstraktre.com/market-watch/sitemap-index.xml): every page, so every published date
 
-For past days, prefer the JSON files over HTML.
+For past days, prefer the JSON files over HTML. To link to one signal, add `#signal-<id>` to its day's page, using the signal's `id` from the JSON.
+
+## Search
+
+- [Search index (JSON)](https://abstraktre.com/market-watch/search-index.json): every signal, newest first, with its `date`, `rank`, `id`, `tags`, and `en` and `zh` objects holding its `title` and `thesis`; `zh` is missing when that day has no Simplified Chinese translation
+- [Search page](https://abstraktre.com/market-watch/search/): `search/?q=words` matches signals containing every word, `search/?tag=Nvidia` one exact tag
+
+To find signals by topic, company or person, fetch the search index and filter it. The search page runs in the browser: its HTML holds no results.

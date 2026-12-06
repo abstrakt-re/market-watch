@@ -55,7 +55,7 @@ export const TEXT = {
     chooseDate: "选择日期",
     noBrief: "{date}无简报。",
     search: "搜索",
-    searchPlaceholder: "搜索消息：Nvidia, Treasury…",
+    searchPlaceholder: "搜索消息：英伟达, 美债…",
     popularTags: "常见标签",
     loading: "加载中…",
     searchUnavailable: "搜索暂时无法使用。",
