@@ -4,7 +4,7 @@ interface Props {
   title?: string;
   lang: Lang;
   // This page's path after the language's root: "" for the home page, "2026-11-13/" for a
-  // date page.
+  // date page, "search/" for the search page.
   path?: string;
   // A summary for search results, and for link previews unless previewDescription is given.
   // Defaults to the site's tagline.
@@ -109,7 +109,25 @@ const summary = description ?? text.description;
             中文
           </a>
         </nav>
-        <a class="newsletter-link" href={`${base}subscribe.html`}>
+        <a
+          class="utility-link"
+          href={pageUrl(lang, "search/")}
+          aria-current={path === "search/" ? "page" : undefined}
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+            <circle
+              cx="10.5"
+              cy="10.5"
+              r="6.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+            ></circle>
+            <path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2.5"></path>
+          </svg>
+          <span>{text.search}</span>
+        </a>
+        <a class="utility-link" href={`${base}subscribe.html`}>
           <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
             <rect
               x="3"
@@ -131,7 +149,11 @@ const summary = description ?? text.description;
           <p class="eyebrow">{text.eyebrow}</p>
           <slot name="dateline" />
         </div>
-        <h1>Market Watch</h1>
+        <h1>
+          <a href={pageUrl(lang)} aria-current={path === "" ? "page" : undefined}>
+            Market Watch
+          </a>
+        </h1>
       </header>
       <slot />
       <footer class="market-watch-footer">

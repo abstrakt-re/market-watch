@@ -2,7 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import Dateline from "./Dateline.astro";
 import { briefDates, loadBrief } from "../briefs";
-import { TEXT, formatDay, type Lang } from "../i18n";
+import { TEXT, formatDay, searchUrl, type Lang } from "../i18n";
 
 interface Props {
   lang: Lang;
@@ -52,11 +52,24 @@ const top = date ? signals[0] : undefined;
         {shown?.englishFallback && <p class="language-note">暂无中文版，以下为英文原文。</p>}
         <ul class="signal-list" lang={shown?.englishFallback ? "en" : undefined}>
           {signals.map((signal) => (
-            <li>
+            // The id lets a search result link straight to this signal.
+            <li id={`signal-${signal.id}`}>
               <span class="signal-rank">{signal.rank}</span>
               <div class="signal-body">
                 <p class="signal-title">{signal.title}</p>
                 <p class="signal-thesis">{signal.thesis}</p>
+                {signal.tags.length > 0 && (
+                  <ul class="signal-tags" aria-label={text.tags}>
+                    {signal.tags.map((tag) => (
+                      <li>
+                        {/* Tags stay in English on Chinese pages. */}
+                        <a href={searchUrl(lang, { tag })} lang={lang === "zh" ? "en" : undefined}>
+                          {tag}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             </li>
           ))}

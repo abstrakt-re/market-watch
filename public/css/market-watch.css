@@ -35,14 +35,21 @@ body {
   padding: 76px 0 40px;
 }
 
-/* Language and newsletter links, in the top right corner above the masthead. The negative
-   top margin pulls them up into the page's top padding, so the masthead stays at 76px. */
+/* Language, search and newsletter links, in the top right corner above the masthead. The
+   negative top margin pulls them up into the page's top padding, so the masthead stays at
+   76px. */
 .utility-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
-  gap: 20px;
+  gap: 8px 20px;
   margin: -52px 0 34px;
+}
+
+/* No item breaks inside itself: if the row runs out of room, a whole link moves down. */
+.utility-bar > * {
+  white-space: nowrap;
 }
 
 .masthead {
@@ -176,19 +183,27 @@ span.day-arrow {
   font-size: inherit;
 }
 
+/* "No brief for …". The footer is always there, empty until a reader picks a day without a
+   brief, so the gap above it comes only with the text. */
 .calendar-panel .rdp-footer {
   max-width: calc(7 * var(--rdp-day-width));
-  margin-top: 8px;
   color: var(--body);
   font-size: 0.8125rem;
   line-height: 1.4;
 }
 
+.calendar-panel .rdp-footer span:not(:empty) {
+  display: block;
+  margin-top: 8px;
+}
+
 .eyebrow,
 .brief-date,
+.result-date,
+.search-popular-label,
 .market-watch-footer p,
 .language-toggle,
-.newsletter-link {
+.utility-link {
   margin: 0;
   color: var(--muted);
   font-size: 0.78rem;
@@ -216,6 +231,16 @@ h1 {
   line-height: 0.95;
 }
 
+/* The title links to the home page: today's brief. */
+h1 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1 a:hover {
+  color: var(--body);
+}
+
 .results {
   padding: 36px 0 48px;
 }
@@ -230,22 +255,41 @@ h1 {
   display: none;
 }
 
-.signal-list li {
+/* `>`: only the signals, not the items of each signal's tag list. */
+.signal-list > li {
   display: grid;
   grid-template-columns: 28px minmax(0, 1fr);
   padding: 28px 0;
+  /* Room above a signal that a link scrolls to. */
+  scroll-margin-top: 24px;
 }
 
-.signal-list li:first-child {
+.signal-list > li:first-child {
   padding-top: 0;
 }
 
-.signal-list li:last-child {
+.signal-list > li:last-child {
   padding-bottom: 0;
 }
 
-.signal-list li + li {
+.signal-list > li + li {
   border-top: 1px solid var(--line);
+}
+
+/* A search result opens its day at the signal (#signal-<id>), which glows briefly. */
+.signal-list > li:target {
+  animation: signal-highlight 2.4s ease-out;
+}
+
+@keyframes signal-highlight {
+  from {
+    background-color: rgba(196, 77, 43, 0.1);
+    box-shadow: 0 0 0 12px rgba(196, 77, 43, 0.1);
+  }
+  to {
+    background-color: transparent;
+    box-shadow: 0 0 0 12px transparent;
+  }
 }
 
 .signal-rank,
@@ -274,6 +318,213 @@ h1 {
   font-size: 1.0625rem;
   line-height: 1.6;
   text-wrap: pretty;
+}
+
+/* A signal's tags, each a link to the search page: NVIDIA · JENSEN HUANG · AMD */
+.signal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+/* Each dot ends its tag. Every tag is a flex item that wraps to the next line whole, so a line
+   always starts with a tag, and a tag too long for one line breaks inside itself. */
+.signal-tags li:not(:last-child)::after {
+  margin: 0 8px;
+  color: var(--line);
+  content: "·";
+}
+
+.signal-tags a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.signal-tags a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+/* Search page */
+.search {
+  padding: 36px 0 48px;
+}
+
+.search-form {
+  position: relative;
+}
+
+.search-form svg {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  color: var(--muted);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 16px 14px 44px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--ink);
+  background: var(--surface);
+  font: inherit;
+  font-size: 1.0625rem;
+}
+
+.search-input::placeholder {
+  color: var(--muted);
+}
+
+/* A 2px ink border while typing. */
+.search-input:focus {
+  border-color: var(--ink);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--ink);
+}
+
+/* The result count, and beside it the button that opens the calendar of matches. */
+.search-summary {
+  /* The calendar opens below this row, from its left edge. */
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  margin-top: 16px;
+}
+
+.search-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.calendar-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  background: none;
+  font: inherit;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+
+.calendar-button svg {
+  color: var(--accent);
+}
+
+.calendar-button:hover {
+  color: var(--ink);
+}
+
+.search-summary .calendar-panel {
+  right: auto;
+  left: 0;
+}
+
+/* A dot under each day with a match. */
+.calendar-panel .rdp-day_button {
+  position: relative;
+}
+
+.calendar-panel .rdp-day.match .rdp-day_button::after {
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  content: "";
+  background: var(--accent);
+  transform: translateX(-50%);
+}
+
+/* The tag being searched for, and a button that clears it. */
+.search-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.search-tag strong {
+  color: var(--ink);
+}
+
+.search-tag button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.search-tag button:hover {
+  color: var(--ink);
+}
+
+/* 12px here plus the summary row's 16px keeps 28px under the box. */
+.search-popular {
+  margin-top: 12px;
+}
+
+.search-popular-label {
+  margin-bottom: 6px;
+}
+
+.search-results {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.search-results > li {
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.result-date {
+  margin-bottom: 8px;
+}
+
+/* A result's title links to its day's page. */
+.signal-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.signal-title a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
 }
 
 .empty-state {
@@ -311,7 +562,7 @@ h1 {
 }
 
 .rss-link,
-.newsletter-link {
+.utility-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -319,8 +570,16 @@ h1 {
 }
 
 .rss-link svg,
-.newsletter-link svg {
+.utility-link svg {
   color: var(--accent);
+}
+
+/* On the search page, its link is marked like the current language. */
+.utility-link[aria-current] {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
 }
 
 .language-toggle {
@@ -505,8 +764,10 @@ h1 {
     padding-top: 48px;
   }
 
-  /* The links stay in their own row at the top of the padding, 16px above the masthead. */
+  /* The links stay in their own row at the top of the padding, 16px above the masthead.
+     Narrower gaps keep the three on one line at 320px. */
   .utility-bar {
+    column-gap: 14px;
     margin: 0 0 16px;
   }
 
@@ -522,7 +783,7 @@ h1 {
     padding: 32px 0 38px;
   }
 
-  .signal-list li {
+  .signal-list > li {
     grid-template-columns: 22px minmax(0, 1fr);
     padding: 24px 0;
   }

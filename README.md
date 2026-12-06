@@ -27,15 +27,16 @@ One brief, published wherever you read:
 | JSON (today, Simplified Chinese) | https://abstraktre.com/market-watch/data/market-watch.zh.json |
 | Email | [Sign up](https://abstraktre.com/market-watch/subscribe.html) |
 
-The English and Chinese pages link to each other with `EN / 中文`, and old `?lang=zh` links still open the Chinese page. The Chinese brief is an AI translation of the English one; when today's translation is not ready, the Chinese page shows English. RSS, markdown and email are English only.
+The English and Chinese pages link to each other with `EN / 中文`. The Chinese brief is an AI translation of the English one, and falls back to the English brief when translation is not ready. RSS, markdown and email are English only.
 
 Add the live site URL or `feed.xml` to a feed reader to subscribe. Each RSS item is one signal. To get the brief by email instead, use the **Newsletter** link at the top of the page.
 
 Agents: start at [`llms.txt`](https://abstraktre.com/market-watch/llms.txt), then fetch markdown or RSS. They carry the same brief as the page, without the page layout. For past days, fetch the JSON below.
 
-## Past briefs
+## Website
+### Navigate past briefs
 
-Every brief since October 19, 2026 has its own page. The arrows beside the date step to the previous and next brief, and clicking the date opens a calendar. Weekends and holidays have no brief.
+The arrows beside the date step to the previous and next brief, and clicking the date opens a calendar. Weekends and holidays have no brief. The [sitemap](https://abstraktre.com/market-watch/sitemap-index.xml) lists every page.
 
 | Past brief | URL |
 | --- | --- |
@@ -44,7 +45,21 @@ Every brief since October 19, 2026 has its own page. The arrows beside the date 
 | JSON | https://abstraktre.com/market-watch/data/briefs/YYYY-MM-DD.json |
 | JSON (Simplified Chinese) | https://abstraktre.com/market-watch/data/briefs/YYYY-MM-DD.zh.json |
 
-A Chinese file exists for each day whose translation was published; on other days the Chinese page shows English. The [sitemap](https://abstraktre.com/market-watch/sitemap-index.xml) lists every page.
+
+### Search
+
+The **Search** link at the top of every page searches every past brief through title, explanation or tags, in English or Chinese. Results are newest first, and each opens its day's brief at that signal. **Show on calendar** marks the days with a match.
+
+Each signal lists its tags: the companies, people, places and topics it is about. Clicking a tag lists all historical signals with that tag.
+
+| Search | URL |
+| --- | --- |
+| Words | https://abstraktre.com/market-watch/search/?q=treasury+yields |
+| A tag | https://abstraktre.com/market-watch/search/?tag=Nvidia |
+| In Simplified Chinese | https://abstraktre.com/market-watch/zh/search/?q=英伟达 |
+| Search index (JSON) | https://abstraktre.com/market-watch/search-index.json |
+
+The search runs in the browser, so its links can be shared but the page's HTML holds no results. The search index holds every signal, newest first, with its date, rank, id, tags, and its title and explanation in English and, when translated, Chinese. Agents should fetch it and filter it themselves.
 
 ## Disclaimer
 
