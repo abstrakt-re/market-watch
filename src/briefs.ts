@@ -26,3 +26,41 @@ export async function loadBrief(date: string, lang: Lang) {
   }
   return { brief: english.data, englishFallback: lang === "zh" };
 }
+
+// One signal in the search page's data, with its text in both languages so a search in
+// either language finds it.
+export interface SearchEntry {
+  date: string;
+  rank: number;
+  id: string;
+  tags: string[];
+  en: { title: string; thesis: string };
+  // Only when the day has a Chinese brief translated from this English one.
+  zh?: { title: string; thesis: string };
+}
+
+// Every signal of every brief, newest day first and by rank within a day.
+export async function searchEntries(): Promise<SearchEntry[]> {
+  const entries: SearchEntry[] = [];
+  for (const date of (await briefDates()).reverse()) {
+    const english = await loadBrief(date, "en");
+    const chinese = await loadBrief(date, "zh");
+    const translated = chinese && !chinese.englishFallback ? chinese.brief.signals : [];
+    for (const signal of english?.brief.signals ?? []) {
+      const entry: SearchEntry = {
+        date,
+        rank: signal.rank,
+        id: signal.id,
+        tags: signal.tags,
+        en: { title: signal.title, thesis: signal.thesis },
+      };
+      // A translated signal keeps its English id.
+      const zh = translated.find((candidate) => candidate.id === signal.id);
+      if (zh) {
+        entry.zh = { title: zh.title, thesis: zh.thesis };
+      }
+      entries.push(entry);
+    }
+  }
+  return entries;
+}
