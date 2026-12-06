@@ -16,6 +16,7 @@ export const TEXT = {
     dates: "Briefs by date",
     previous: "Previous brief: ",
     next: "Next brief: ",
+    tags: "Tags",
     chooseDate: "Choose a date",
     calendarKey: "Days in bold have a brief.",
     // {date} is replaced with the day.
@@ -39,6 +40,7 @@ export const TEXT = {
     dates: "按日期浏览",
     previous: "上一期：",
     next: "下一期：",
+    tags: "标签",
     chooseDate: "选择日期",
     calendarKey: "粗体日期有简报。",
     noBrief: "{date}无简报。",
@@ -51,6 +53,12 @@ export type Lang = keyof typeof TEXT;
 export function pageUrl(lang: Lang, path = ""): string {
   const root = lang === "zh" ? "zh/" : "";
   return `${import.meta.env.BASE_URL}${root}${path}`;
+}
+
+// The search page in a language, with a search in its URL:
+// searchUrl("en", { tag: "Jensen Huang" }) is "/market-watch/search/?tag=Jensen+Huang".
+export function searchUrl(lang: Lang, search: { q: string } | { tag: string }): string {
+  return `${pageUrl(lang, "search/")}?${new URLSearchParams(search)}`;
 }
 
 // A brief's date is a calendar day, not a moment, so it is read and shown in UTC. In any
