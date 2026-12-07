@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-07T07:27:33.317717-05:00",
+  "signals": [
+    {
+      "id": "f62a679d-ec88-45f3-aa60-8b82baeeba43",
+      "rank": 1,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Securities and Exchange Commission",
+        "Todd Blanche",
+        "Federal Bureau of Investigation"
+      ],
+      "thesis": "继首席执行官黄仁勋出席国会听证会以及此前参议院对其会计做法提出质疑后，英伟达未能在美国证券交易委员会（SEC）规定的关键截止日期前提交10-Q季度报告，并称内部控制存在“重大缺陷”，导致其股价在周五和周一的延时交易中大幅下挫。与此同时，美国司法部长托德·布兰奇（Todd Blanche）证实检察官正在调查英伟达——不过他指出目前尚无证据表明黄仁勋或该公司存在犯罪行为；另据报道，美国商务部长霍华德·卢特尼克（Howard Lutnick）的副手因其干预英伟达相关调查而向联邦调查局（FBI）举报。",
+      "title": "英伟达因内控缺陷未按期提交10-Q报告，美国司法部证实正对其展开调查"
+    },
+    {
+      "id": "ea93fdb6-781a-404c-913d-d5dcbe86f9aa",
+      "rank": 2,
+      "tags": [
+        "Bitcoin",
+        "OpenAI",
+        "Anthropic",
+        "National Security Agency"
+      ],
+      "thesis": "继最初因加密警告暴跌后，比特币周末跌破41,000美元（过去一个月市值腰斩），部分最早期比特币钱包突然转移12亿美元资产加剧了安全担忧。随后，在OpenAI和Anthropic发表联合声明安抚市场恐慌并承诺加快防范密码学攻击后，比特币反弹突破48,000美元；另据报道，美国国家安全局（NSA）正在考虑限制人工智能驱动的密码学研究。",
+      "title": "OpenAI与Anthropic安抚加密恐慌，比特币反弹突破48,000美元"
+    },
+    {
+      "id": "9d3e88d7-2b77-44ce-af6b-33d574a31b7a",
+      "rank": 3,
+      "tags": [
+        "Nasdaq",
+        "NYSE Arca"
+      ],
+      "thesis": "在完成前期准备且华尔街警告流动性稀薄可能引发波动的背景下，纳斯达克和NYSE Arca于美东时间周日晚9点启动每周5天、每天23小时（23/5）交易机制，在流动性竞争日益激烈之际增设交易所夜盘时段。",
+      "title": "纳斯达克与NYSE Arca推出每周5天23小时股票夜盘交易"
+    },
+    {
+      "id": "23558efe-f13a-4210-ae50-efa96a36a917",
+      "rank": 4,
+      "tags": [
+        "Iran",
+        "Central Intelligence Agency",
+        "Strait of Hormuz",
+        "John Ratcliffe"
+      ],
+      "thesis": "在海湾调解方努力重启陷入僵局的霍尔木兹海峡和平谈判之际，美军使一艘试图强闯伊朗港口封锁线的商船油轮失去动力。此外，美国中央情报局（CIA）局长约翰·拉特克利夫（John Ratcliffe）表示，伊朗将在年底前完全丧失石油收入，为47年来首次，这加大了对德黑兰的经济施压，迫使其满足美方要求。",
+      "title": "美军瘫痪强闯伊朗封锁线油轮，中情局称德黑兰石油收入将归零"
+    },
+    {
+      "id": "3e9cfae9-867e-4317-a56b-0ffb0807240f",
+      "rank": 5,
+      "tags": [
+        "Blue Origin",
+        "Jeff Bezos",
+        "Amazon"
+      ],
+      "thesis": "杰夫·贝索斯（Jeff Bezos）旗下的太空公司蓝色起源（Blue Origin）以约1400亿美元的估值完成首轮外部融资，改变了以往依赖贝索斯抛售亚马逊股票输血的模式，此前亚马逊刚向蓝色起源采购了120次卫星发射服务。",
+      "title": "蓝色起源首轮外部融资估值达1400亿美元"
+    }
+  ]
+}
