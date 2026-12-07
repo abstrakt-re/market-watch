@@ -1,6 +1,8 @@
 export const TEXT = {
   en: {
     htmlLang: "en",
+    // The masthead and page titles. Email, RSS and the podcast use the English name.
+    name: "Wave Log",
     ogLocale: "en_US",
     description: "A daily TL;DR on big news for markets, across tech, business and the economy.",
     // Between the day's headlines in its search summary.
@@ -37,13 +39,14 @@ export const TEXT = {
   // trims and Safari doesn't, so spacing around them differed between browsers.
   zh: {
     htmlLang: "zh-Hans",
+    name: "观潮日志",
     ogLocale: "zh_CN",
-    description: "今日值得关注：科技、商业与经济简报。",
+    description: "每日速览牵动市场的科技、商业与经济要闻。",
     listSeparator: "；",
-    eyebrow: "每日市场信号",
+    eyebrow: "每日速览，市场要闻",
     newsletter: "英文邮件订阅",
     rss: "RSS (英文)",
-    credit: "Wave Log 由 Abstrakt Re 出品",
+    credit: "观潮日志由 Abstrakt Re 出品",
     contact: "(联系：contact AT abstraktre.com)。",
     results: "市场信号",
     empty: "暂无消息。",
