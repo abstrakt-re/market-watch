@@ -9,7 +9,7 @@ interface Props {
 const { lang } = Astro.props;
 ---
 
-<Layout lang={lang} path="search/" title={`${TEXT[lang].search} | Market Watch`}>
+<Layout lang={lang} path="search/" title={`${TEXT[lang].search} | Wave Log`}>
   {/* Searching is the page's whole purpose, so it becomes interactive as soon as it loads. */}
   <Search client:load lang={lang} />
 </Layout>

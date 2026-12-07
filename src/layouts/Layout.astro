@@ -19,7 +19,7 @@ interface Props {
 const {
   lang,
   path = "",
-  title = "Market Watch",
+  title = "Wave Log",
   description,
   previewTitle,
   previewDescription,
@@ -45,7 +45,7 @@ const summary = description ?? text.description;
     <link rel="canonical" href={url} />
     <link rel="icon" href="https://avatars.githubusercontent.com/u/337943099?s=200&v=4" />
     {/* What chat apps and social sites show for a shared link (Open Graph). */}
-    <meta property="og:site_name" content="Market Watch" />
+    <meta property="og:site_name" content="Wave Log" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={url} />
     <meta property="og:title" content={previewTitle ?? title} />
@@ -62,7 +62,7 @@ const summary = description ?? text.description;
     <link
       rel="alternate"
       type="application/rss+xml"
-      title="Market Watch: daily market signals"
+      title="Wave Log: a daily TL;DR on big news for markets"
       href={`${base}feed.xml`}
     />
     {/* today.md is the latest brief, so only the home pages offer it. */}
@@ -76,7 +76,7 @@ const summary = description ?? text.description;
     )}
     <link rel="describedby" href={`${base}llms.txt`} />
     <link rel="sitemap" href={`${base}sitemap-index.xml`} />
-    <link rel="stylesheet" href={`${base}css/market-watch.css`} />
+    <link rel="stylesheet" href={`${base}css/wave-log.css`} />
     <link rel="alternate" hreflang="en" href={new URL(pages.en, Astro.site)} />
     <link rel="alternate" hreflang="zh-Hans" href={new URL(pages.zh, Astro.site)} />
     <link rel="alternate" hreflang="x-default" href={new URL(pages.en, Astro.site)} />
@@ -151,12 +151,12 @@ const summary = description ?? text.description;
         </div>
         <h1>
           <a href={pageUrl(lang)} aria-current={path === "" ? "page" : undefined}>
-            Market Watch
+            Wave Log
           </a>
         </h1>
       </header>
       <slot />
-      <footer class="market-watch-footer">
+      <footer class="wave-log-footer">
         {updated && (
           <p>
             {text.updated}

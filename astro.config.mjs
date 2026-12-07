@@ -4,7 +4,7 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
   site: "https://abstraktre.com",
-  base: "/market-watch",
+  base: "/wave-log",
   trailingSlash: "always",
   integrations: [
     react(),
