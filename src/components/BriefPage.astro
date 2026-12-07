@@ -37,7 +37,7 @@ const top = date ? signals[0] : undefined;
 <Layout
   lang={lang}
   path={date ? `${date}/` : ""}
-  title={date ? `${formatDay(date, lang, "short")} | Wave Log` : undefined}
+  title={date ? `${formatDay(date, lang, "short")} | ${TEXT[lang].name}` : undefined}
   description={headlines}
   previewTitle={top?.title}
   previewDescription={top?.thesis}

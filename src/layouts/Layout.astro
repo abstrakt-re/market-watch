@@ -19,7 +19,7 @@ interface Props {
 const {
   lang,
   path = "",
-  title = "Wave Log",
+  title = TEXT[lang].name,
   description,
   previewTitle,
   previewDescription,
@@ -45,7 +45,7 @@ const summary = description ?? text.description;
     <link rel="canonical" href={url} />
     <link rel="icon" href="https://avatars.githubusercontent.com/u/337943099?s=200&v=4" />
     {/* What chat apps and social sites show for a shared link (Open Graph). */}
-    <meta property="og:site_name" content="Wave Log" />
+    <meta property="og:site_name" content={text.name} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={url} />
     <meta property="og:title" content={previewTitle ?? title} />
@@ -151,7 +151,7 @@ const summary = description ?? text.description;
         </div>
         <h1>
           <a href={pageUrl(lang)} aria-current={path === "" ? "page" : undefined}>
-            Wave Log
+            {text.name}
           </a>
         </h1>
       </header>

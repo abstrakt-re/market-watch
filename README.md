@@ -13,6 +13,8 @@ A daily TL;DR on big news for markets, across tech, business and the economy.
 
 Wave Log is a daily research brief on technology, business and the economy. It distills news and tech community discussion into the few signals that matter most, each with a short explanation of why it matters and how it connects to recent events. Produced with AI-assisted research.
 
+The Simplified Chinese edition is called 观潮日志 ("watching the tide"). Email, RSS and the podcast are in English and use the name Wave Log.
+
 ## Channels
 
 One brief, published wherever you read:
