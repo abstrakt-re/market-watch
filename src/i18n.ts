@@ -2,13 +2,13 @@ export const TEXT = {
   en: {
     htmlLang: "en",
     ogLocale: "en_US",
-    description: "What’s worth watching today: a brief on tech, business and the economy.",
+    description: "A daily TL;DR on big news for markets, across tech, business and the economy.",
     // Between the day's headlines in its search summary.
     listSeparator: "; ",
-    eyebrow: "Daily market signals",
+    eyebrow: "A daily TL;DR on big news for markets",
     newsletter: "Newsletter",
     rss: "RSS",
-    credit: "Market Watch is brought to you by Abstrakt Re",
+    credit: "Wave Log is brought to you by Abstrakt Re",
     contact: "(contact AT abstraktre.com).",
     results: "Market signals",
     empty: "No signals yet.",
@@ -43,7 +43,7 @@ export const TEXT = {
     eyebrow: "每日市场信号",
     newsletter: "英文邮件订阅",
     rss: "RSS (英文)",
-    credit: "Market Watch 由 Abstrakt Re 出品",
+    credit: "Wave Log 由 Abstrakt Re 出品",
     contact: "(联系：contact AT abstraktre.com)。",
     results: "市场信号",
     empty: "暂无消息。",
@@ -70,14 +70,14 @@ export const TEXT = {
 export type Lang = keyof typeof TEXT;
 
 // A page's URL in a language. `path` is the part after the language's root:
-// pageUrl("zh", "2026-11-13/") is "/market-watch/zh/2026-11-13/".
+// pageUrl("zh", "2026-11-13/") is "/wave-log/zh/2026-11-13/".
 export function pageUrl(lang: Lang, path = ""): string {
   const root = lang === "zh" ? "zh/" : "";
   return `${import.meta.env.BASE_URL}${root}${path}`;
 }
 
 // The search page in a language, with a search in its URL:
-// searchUrl("en", { tag: "Jensen Huang" }) is "/market-watch/search/?tag=Jensen+Huang".
+// searchUrl("en", { tag: "Jensen Huang" }) is "/wave-log/search/?tag=Jensen+Huang".
 export function searchUrl(lang: Lang, search: { q: string } | { tag: string }): string {
   return `${pageUrl(lang, "search/")}?${new URLSearchParams(search)}`;
 }

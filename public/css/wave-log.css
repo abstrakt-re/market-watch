@@ -201,7 +201,7 @@ span.day-arrow {
 .brief-date,
 .result-date,
 .search-popular-label,
-.market-watch-footer p,
+.wave-log-footer p,
 .language-toggle,
 .utility-link {
   margin: 0;
@@ -536,19 +536,19 @@ h1 a:hover {
   text-align: center;
 }
 
-.market-watch-footer {
+.wave-log-footer {
   display: grid;
   gap: 9px;
   padding-top: 22px;
   border-top: 2px solid var(--ink);
 }
 
-.market-watch-footer a {
+.wave-log-footer a {
   color: inherit;
 }
 
-/* Matches the small print at the bottom of the Market Watch email. */
-.market-watch-footer .footer-credit {
+/* Matches the small print at the bottom of the Wave Log email. */
+.wave-log-footer .footer-credit {
   margin-top: 13px;
   font-size: 0.75rem;
   font-weight: 400;

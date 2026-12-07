@@ -1,16 +1,16 @@
-# Market Watch
+# Wave Log
 
-> What’s worth watching today: a brief on tech, business and the economy. Not investment advice.
+> A daily TL;DR on big news for markets, across tech, business and the economy. Not investment advice.
 
 ## Latest
 
-- [Today (markdown)](https://abstraktre.com/market-watch/today.md)
-- [Today (JSON)](https://abstraktre.com/market-watch/data/market-watch.json)
-- [Today (JSON, Simplified Chinese translation)](https://abstraktre.com/market-watch/data/market-watch.zh.json)
-- [RSS](https://abstraktre.com/market-watch/feed.xml)
-- [Human page](https://abstraktre.com/market-watch/)
-- [Human page (Simplified Chinese translation)](https://abstraktre.com/market-watch/zh/)
-- [Email newsletter sign-up](https://abstraktre.com/market-watch/subscribe.html)
+- [Today (markdown)](https://abstraktre.com/wave-log/today.md)
+- [Today (JSON)](https://abstraktre.com/wave-log/data/today.json)
+- [Today (JSON, Simplified Chinese translation)](https://abstraktre.com/wave-log/data/today.zh.json)
+- [RSS](https://abstraktre.com/wave-log/feed.xml)
+- [Human page](https://abstraktre.com/wave-log/)
+- [Human page (Simplified Chinese translation)](https://abstraktre.com/wave-log/zh/)
+- [Email newsletter sign-up](https://abstraktre.com/wave-log/subscribe.html)
 
 Prefer markdown or RSS over HTML: they carry the same brief, without the page layout.
 
@@ -18,15 +18,15 @@ Prefer markdown or RSS over HTML: they carry the same brief, without the page la
 
 Every brief since 2026-10-19 has a page and a JSON file named by its date, YYYY-MM-DD. Weekends and holidays have none.
 
-- [A day's brief (JSON)](https://abstraktre.com/market-watch/data/briefs/2026-12-04.json): `data/briefs/YYYY-MM-DD.json`, and `YYYY-MM-DD.zh.json` for the Simplified Chinese translation when one was published
-- [A day's human page](https://abstraktre.com/market-watch/2026-12-04/): `YYYY-MM-DD/`, and `zh/YYYY-MM-DD/` in Simplified Chinese
-- [Sitemap](https://abstraktre.com/market-watch/sitemap-index.xml): every page, so every published date
+- [A day's brief (JSON)](https://abstraktre.com/wave-log/data/briefs/2026-12-04.json): `data/briefs/YYYY-MM-DD.json`, and `YYYY-MM-DD.zh.json` for the Simplified Chinese translation when one was published
+- [A day's human page](https://abstraktre.com/wave-log/2026-12-04/): `YYYY-MM-DD/`, and `zh/YYYY-MM-DD/` in Simplified Chinese
+- [Sitemap](https://abstraktre.com/wave-log/sitemap-index.xml): every page, so every published date
 
 For past days, prefer the JSON files over HTML. To link to one signal, add `#signal-<id>` to its day's page, using the signal's `id` from the JSON.
 
 ## Search
 
-- [Search index (JSON)](https://abstraktre.com/market-watch/search-index.json): every signal, newest first, with its `date`, `rank`, `id`, `tags`, and `en` and `zh` objects holding its `title` and `thesis`; `zh` is missing when that day has no Simplified Chinese translation
-- [Search page](https://abstraktre.com/market-watch/search/): `search/?q=words` matches signals containing every word, `search/?tag=Nvidia` one exact tag
+- [Search index (JSON)](https://abstraktre.com/wave-log/search-index.json): every signal, newest first, with its `date`, `rank`, `id`, `tags`, and `en` and `zh` objects holding its `title` and `thesis`; `zh` is missing when that day has no Simplified Chinese translation
+- [Search page](https://abstraktre.com/wave-log/search/): `search/?q=words` matches signals containing every word, `search/?tag=Nvidia` one exact tag
 
 To find signals by topic, company or person, fetch the search index and filter it. The search page runs in the browser: its HTML holds no results.
