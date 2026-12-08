@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-08T07:12:45.579033-05:00",
+  "signals": [
+    {
+      "id": "52395265-a248-465a-be38-7fa41032df11",
+      "rank": 1,
+      "tags": [
+        "SpaceX",
+        "Tesla"
+      ],
+      "thesis": "Following earlier negotiations aimed at announcing a tie-up by Christmas, SpaceX and Tesla ended merger talks after their special committees failed to agree on valuation and other terms. The collapse leaves SpaceX to finance its AI build-out independently, puts pressure on Tesla to find a new growth driver, and weighed on Tesla shares and the broader U.S. technology sector.",
+      "title": "SpaceX and Tesla terminate merger talks over valuation clash"
+    },
+    {
+      "id": "1ca4532f-03c1-4a53-8d4e-9878eda48314",
+      "rank": 2,
+      "tags": [
+        "Nvidia",
+        "Megaspeed",
+        "Tim Teter",
+        "Jensen Huang"
+      ],
+      "thesis": "Following Nvidia's missed 10-Q filing deadline and ongoing congressional and DOJ scrutiny, two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, showing he contradicted CEO Jensen Huang regarding a Megaspeed sales block. Nvidia shares slid 5.7% amid continued investor concern over the delayed filing and questions raised by the congressional testimony.",
+      "title": "Nvidia slides 5.7% as House releases Teter transcript contradicting Huang on Megaspeed"
+    },
+    {
+      "id": "a968c6fe-9373-4d6c-bc2f-81a5b1704f89",
+      "rank": 3,
+      "tags": [
+        "Binance",
+        "Bitcoin",
+        "NATO",
+        "Mark Rutte"
+      ],
+      "thesis": "Following recent encryption security warnings and earlier movements from old Bitcoin wallets, Binance moved $15 billion in Bitcoin to fresh wallets and an early miner shifted $714 million as quantum-computing concerns placed older addresses under scrutiny. Meanwhile, NATO chief Mark Rutte warned that AI advancements could break the alliance's encryption.",
+      "title": "Binance moves $15B in Bitcoin to fresh wallets amid quantum security concerns"
+    },
+    {
+      "id": "b324b020-50eb-4967-9850-1392a21f20f3",
+      "rank": 4,
+      "tags": [
+        "Europe",
+        "Southeast Asia"
+      ],
+      "thesis": "Following a U.S. crackdown on illegal chip trading through Southeast Asia, Chinese smugglers are rerouting AI chips through Europe as Beijing's technology sector races to secure AI computing power.",
+      "title": "Chinese AI chip smugglers reroute through Europe after U.S. crackdown in Southeast Asia"
+    },
+    {
+      "id": "a83ea9fa-bcd1-4672-a640-d53b64fe2839",
+      "rank": 5,
+      "tags": [
+        "Indiana"
+      ],
+      "thesis": "An Indiana bank with nearly $6 billion in assets collapsed due to heavy exposure to troubled loans on apartment buildings, marking a banking failure tied to the $1.8 trillion apartment-debt problem.",
+      "title": "Indiana bank with nearly $6B in assets collapses on troubled apartment loans"
+    }
+  ]
+}

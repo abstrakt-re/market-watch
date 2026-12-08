@@ -1,18 +1,18 @@
-# Wave Log — 2026-12-07
+# Wave Log — 2026-12-08
 
-Updated: 2026-12-07T07:27:33.317717-05:00
+Updated: 2026-12-08T07:12:45.579033-05:00
 
-1. **Nvidia misses 10-Q deadline citing internal control weakness as DOJ confirms probe**  
-   Following congressional testimony by CEO Jensen Huang and earlier senate questions over its accounting practices, Nvidia missed a key SEC filing deadline for its 10-Q and cited a "material weakness" in internal controls, sending its shares sharply lower in Friday and Monday extended trading. Meanwhile, Attorney General Todd Blanche confirmed that prosecutors are investigating Nvidia—though he noted there is no evidence yet that Huang or the company committed a crime—and a report revealed that Commerce Secretary Howard Lutnick's deputies went to the FBI over his meddling in Nvidia probes.
+1. **SpaceX and Tesla terminate merger talks over valuation clash**  
+   Following earlier negotiations aimed at announcing a tie-up by Christmas, SpaceX and Tesla ended merger talks after their special committees failed to agree on valuation and other terms. The collapse leaves SpaceX to finance its AI build-out independently, puts pressure on Tesla to find a new growth driver, and weighed on Tesla shares and the broader U.S. technology sector.
 
-2. **Bitcoin rebounds past $48,000 after OpenAI and Anthropic calm encryption panic**  
-   Following its initial plunge on encryption warnings, Bitcoin fell below $41,000 over the weekend—cutting its value in half over the past month—as the sudden movement of $1.2 billion from some of the oldest Bitcoin wallets exacerbated security fears. The cryptocurrency subsequently rebounded past $48,000 after OpenAI and Anthropic issued a joint statement seeking to calm panic and pledging to speed up efforts to prevent cryptography attacks, while the NSA is reportedly weighing restrictions on AI-powered cryptography work.
+2. **Nvidia slides 5.7% as House releases Teter transcript contradicting Huang on Megaspeed**  
+   Following Nvidia's missed 10-Q filing deadline and ongoing congressional and DOJ scrutiny, two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, showing he contradicted CEO Jensen Huang regarding a Megaspeed sales block. Nvidia shares slid 5.7% amid continued investor concern over the delayed filing and questions raised by the congressional testimony.
 
-3. **Nasdaq and NYSE Arca launch 23/5 overnight stock trading**  
-   Following earlier preparations and Wall Street warnings of potential volatility amid thin liquidity, Nasdaq and NYSE Arca launched 23/5 trading on Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.
+3. **Binance moves $15B in Bitcoin to fresh wallets amid quantum security concerns**  
+   Following recent encryption security warnings and earlier movements from old Bitcoin wallets, Binance moved $15 billion in Bitcoin to fresh wallets and an early miner shifted $714 million as quantum-computing concerns placed older addresses under scrutiny. Meanwhile, NATO chief Mark Rutte warned that AI advancements could break the alliance's encryption.
 
-4. **U.S. disables tanker breaching Iran blockade as CIA says Tehran's oil income will hit zero**  
-   The U.S. disabled a commercial tanker attempting to breach its blockade of Iranian ports as Gulf mediators struggled to revive stalled Strait of Hormuz peace talks. Separately, CIA Director John Ratcliffe stated that Iran will lose all oil revenue by the end of the year for the first time in 47 years, increasing economic pressure on Tehran to meet U.S. demands.
+4. **Chinese AI chip smugglers reroute through Europe after U.S. crackdown in Southeast Asia**  
+   Following a U.S. crackdown on illegal chip trading through Southeast Asia, Chinese smugglers are rerouting AI chips through Europe as Beijing's technology sector races to secure AI computing power.
 
-5. **Blue Origin valued at $140B in first outside funding round**  
-   Jeff Bezos' space company Blue Origin closed its first outside funding round at a valuation of roughly $140 billion, shifting from its historical reliance on Bezos' sales of Amazon stock and following Amazon's recent purchase of 120 Blue Origin satellite launches.
+5. **Indiana bank with nearly $6B in assets collapses on troubled apartment loans**  
+   An Indiana bank with nearly $6 billion in assets collapsed due to heavy exposure to troubled loans on apartment buildings, marking a banking failure tied to the $1.8 trillion apartment-debt problem.
