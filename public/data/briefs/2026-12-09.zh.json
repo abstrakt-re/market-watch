@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-09T07:19:14.593550-05:00",
+  "signals": [
+    {
+      "id": "a9cda1d1-fbf2-4718-81fb-bd2430de92eb",
+      "rank": 1,
+      "tags": [
+        "S&P Global Ratings",
+        "Nvidia",
+        "China",
+        "Jensen Huang",
+        "Southern District of New York"
+      ],
+      "thesis": "在英伟达推迟提交10-Q文件、面临美国司法部审查以及就中国关联问题出席国会作证后，因围绕首席执行官黄仁勋的治理审查令这家芯片制造商的债券和信用利差承压，标普将英伟达的AA信用评级列入审查名单。此外，纽约南区联邦检察官指控一名中国籍首席执行官涉嫌串谋向中国转运英伟达GPU，这是已知首宗与转运英伟达技术相关的刑事起诉。",
+      "title": "标普审查英伟达AA评级，纽约南区就向中国转运GPU提起首宗刑事诉讼"
+    },
+    {
+      "id": "a780c57f-33ab-4406-853c-b09e7f68d0b6",
+      "rank": 2,
+      "tags": [
+        "U.S. Department of Labor",
+        "401(k)"
+      ],
+      "thesis": "美国劳工部发布最终规则，降低雇主的诉讼风险，以推动401(k)固定缴款退休计划增加对另类资产（包括私募股权、风险投资、私募信贷和基础设施）的配置。",
+      "title": "美国劳工部发布最终规则，向401(k)计划开放私募市场资产"
+    },
+    {
+      "id": "4cee8d07-f0d8-460c-94e2-9863110ecb4e",
+      "rank": 3,
+      "tags": [
+        "Samsung",
+        "Modexus Solutions"
+      ],
+      "thesis": "三星同意以145亿美元收购美国公司Modexus Solutions，以扩大其AI数据中心冷却业务。",
+      "title": "三星拟以145亿美元收购Modexus Solutions，发力AI数据中心冷却业务"
+    },
+    {
+      "id": "e2da4a00-eae2-4af4-af4f-ad9df9b00389",
+      "rank": 4,
+      "tags": [
+        "Melrose Industries",
+        "Advent"
+      ],
+      "thesis": "航空航天与国防公司Melrose Industries收到私募股权公司Advent牵头财团提出的114.4亿美元收购要约，推动Melrose股价上涨22%。",
+      "title": "Melrose Industries获Advent牵头财团114.4亿美元收购要约，股价飙升22%"
+    },
+    {
+      "id": "5009d25e-2c46-4b2b-8236-09ab44aa8c0d",
+      "rank": 5,
+      "tags": [
+        "Riyadh",
+        "Kingdom Centre",
+        "Iran",
+        "Oil",
+        "Saudi Arabia"
+      ],
+      "thesis": "在美国封锁伊朗港口及霍尔木兹海峡和平谈判陷入僵局后，胡塞武装发射的一枚炮弹击中利雅得地标建筑王国中心大厦，造成13人受伤。此举升级了与沙特阿拉伯的敌对行动，与此同时美国进一步加大了对伊朗石油的制裁力度。",
+      "title": "胡塞武装袭击利雅得王国中心大厦，美国收紧对伊朗石油制裁"
+    }
+  ]
+}

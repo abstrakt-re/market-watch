@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-09T07:19:14.593550-05:00",
+  "signals": [
+    {
+      "id": "a9cda1d1-fbf2-4718-81fb-bd2430de92eb",
+      "rank": 1,
+      "tags": [
+        "S&P Global Ratings",
+        "Nvidia",
+        "China",
+        "Jensen Huang",
+        "Southern District of New York"
+      ],
+      "thesis": "Following Nvidia's delayed 10-Q filing, DOJ scrutiny, and congressional testimony over China ties, S&P placed Nvidia's AA credit rating under review as governance scrutiny around CEO Jensen Huang weighs on the chipmaker's bonds and credit spreads. Separately, federal prosecutors in the Southern District of New York charged a Chinese CEO with conspiracy to divert Nvidia GPUs to China, marking the first known criminal prosecution tied to the diversion of Nvidia's technology.",
+      "title": "S&P reviews Nvidia's AA rating as SDNY brings first criminal case over China GPU diversion"
+    },
+    {
+      "id": "a780c57f-33ab-4406-853c-b09e7f68d0b6",
+      "rank": 2,
+      "tags": [
+        "U.S. Department of Labor",
+        "401(k)"
+      ],
+      "thesis": "The U.S. Labor Department issued a final rule easing litigation risk for employers to boost the uptake of alternative assets—including private equity, venture capital, private credit, and infrastructure—in 401(k) defined-contribution retirement plans.",
+      "title": "Labor Department issues final rule opening 401(k) plans to private-market assets"
+    },
+    {
+      "id": "4cee8d07-f0d8-460c-94e2-9863110ecb4e",
+      "rank": 3,
+      "tags": [
+        "Samsung",
+        "Modexus Solutions"
+      ],
+      "thesis": "Samsung agreed to acquire U.S.-based Modexus Solutions for $14.5 billion to expand its AI data center cooling business.",
+      "title": "Samsung to acquire Modexus Solutions for $14.5B in AI data center cooling push"
+    },
+    {
+      "id": "e2da4a00-eae2-4af4-af4f-ad9df9b00389",
+      "rank": 4,
+      "tags": [
+        "Melrose Industries",
+        "Advent"
+      ],
+      "thesis": "Aerospace and defense company Melrose Industries received an $11.44 billion takeover offer from a consortium led by private-equity firm Advent, sending Melrose shares up 22%.",
+      "title": "Melrose Industries surges 22% on $11.44B takeover offer from Advent-led consortium"
+    },
+    {
+      "id": "5009d25e-2c46-4b2b-8236-09ab44aa8c0d",
+      "rank": 5,
+      "tags": [
+        "Riyadh",
+        "Kingdom Centre",
+        "Iran",
+        "Oil",
+        "Saudi Arabia"
+      ],
+      "thesis": "Following the U.S. blockade of Iranian ports and stalled Strait of Hormuz peace talks, a Houthi projectile struck Riyadh's landmark Kingdom Centre tower, injuring 13 people in an escalation of hostilities with Saudi Arabia as the U.S. doubles down on Iran oil sanctions.",
+      "title": "Houthi strike hits Riyadh's Kingdom Centre tower as U.S. tightens Iran oil sanctions"
+    }
+  ]
+}
