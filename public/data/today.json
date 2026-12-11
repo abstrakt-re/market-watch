@@ -1,62 +1,61 @@
 {
-  "generated_at": "2026-12-10T07:19:06.067253-05:00",
+  "generated_at": "2026-12-11T07:17:12.915016-05:00",
   "signals": [
     {
-      "id": "61c96b18-ef79-43ce-acb8-bd9f6f39d04d",
+      "id": "7064ce2c-1e9c-490e-8ed8-5195dd0ba310",
       "rank": 1,
       "tags": [
+        "Consumer Price Index",
+        "Nscale",
         "Federal Reserve",
-        "Kevin Warsh",
-        "Eurozone",
-        "Euro",
-        "Gold",
-        "DoubleLine Capital",
-        "Jeffrey Gundlach"
+        "Nvidia",
+        "Nasdaq 100",
+        "Bitcoin"
       ],
-      "thesis": "Defying demands from the White House for rate cuts, the Federal Reserve unanimously raised its benchmark interest rate by 25 basis points to a range of 4% to 4.25%—its second hike of the year—and projected an additional 50 basis points of increases in 2027 to combat inflation. Following the decision and Chair Kevin Warsh's press conference, U.S. Treasuries rallied, Eurozone bond yields edged lower as the euro retreated, gold reversed gains, and U.S. stocks clawed back initial declines while DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions.",
-      "title": "Federal Reserve raises rates 25 bps to 4%–4.25% and projects 50 bps of 2027 hikes"
+      "thesis": "Following the Federal Reserve's rate hike to 4%–4.25% and earlier futures declines over data-center financing strains, U.S. November CPI data showed annual inflation holding steady at 3.7% despite a 0.1% monthly dip from lower gasoline prices, as food and electricity costs rose. The stubborn inflation reading reinforced expectations for further Fed rate hikes in 2027 and combined with Nscale's data-center project pause and Nvidia's ongoing crisis to trigger a broad market selloff, sending the Nasdaq 100 down more than 3% on Thursday and dragging down global equities and Bitcoin while boosting U.S. Treasuries and the dollar.",
+      "title": "November CPI holds at 3.7% and Nscale data-center pause deepens global tech rout"
     },
     {
-      "id": "c22c6ce7-45ab-4c1b-8010-e9b2d3ef8289",
+      "id": "8ce62b7f-59e0-4a52-86f5-29693b931c60",
       "rank": 2,
       "tags": [
-        "Nvidia",
-        "Securities and Exchange Commission",
-        "Department of Justice",
-        "Megaspeed",
-        "Jensen Huang"
+        "Israel",
+        "Gadi Eisenkot",
+        "Iran",
+        "Oil",
+        "Benjamin Netanyahu"
       ],
-      "thesis": "After missing its initial SEC deadline and facing an S&P credit rating review and congressional scrutiny, Nvidia filed its delayed 10-Q quarterly report, disclosing ongoing investigations by the SEC, DOJ, and Commerce Department into matters related to Megaspeed and others. The company also reduced CEO Jensen Huang's salary to $1 while granting retention bonuses to other executives, as lawmakers added AI chip export controls to a defense bill days before a potential government shutdown.",
-      "title": "Nvidia files delayed 10-Q disclosing SEC, DOJ, and Commerce probes and cuts Huang's pay to $1"
+      "thesis": "Gadi Eisenkot won a confidence vote to form a new government in Israel, ending Prime Minister Benjamin Netanyahu's hold on power. Political shifts in Israel and the U.S. raised hopes for a de-escalation in the Iran conflict, sending oil prices down 4% with Brent crude falling below $86 a barrel to its lowest level since August.",
+      "title": "Israel ousts Netanyahu for Eisenkot government as Iran de-escalation hopes send oil down 4%"
     },
     {
-      "id": "70ddf988-acee-4993-8203-441e9f4f9286",
+      "id": "d71ab9a7-534a-4156-823a-f669c80b4dda",
       "rank": 3,
       "tags": [
-        "Broadcom"
+        "Federal Reserve"
       ],
-      "thesis": "Broadcom reported an earnings beat and issued strong forward guidance as its AI chip sales rose 245%. The results arrive as the technology sector faces a selloff over AI buildout concerns and Nvidia's regulatory scrutiny.",
-      "title": "Broadcom beats earnings and issues strong guidance on 245% AI chip sales surge"
+      "thesis": "The Federal Reserve finalized rules loosening post-2008 capital requirements for U.S. banks, allowing them to hold billions of dollars less in capital against economic downturns. The measure passed over a rare dissent from three Democratic-appointed governors who questioned the reduction.",
+      "title": "Federal Reserve finalizes rules loosening U.S. bank capital requirements over rare dissent"
     },
     {
-      "id": "ef3ca351-ce80-4370-8532-bf81eee234db",
+      "id": "c78de24c-0626-4964-838e-8f0c8a8a223a",
       "rank": 4,
       "tags": [
-        "Bank of Canada",
-        "Canada",
-        "Tiff Macklem"
-      ],
-      "thesis": "The Bank of Canada raised its benchmark overnight rate to 2.75% in its second consecutive hike, with Governor Tiff Macklem citing elevated inflation and cost pressures. Canadian bonds rallied across the curve after the central bank stated the move brings policy to a more neutral level and signaled comfort with waiting for further economic data before acting again.",
-      "title": "Bank of Canada raises rates to 2.75% for second straight meeting and adopts neutral stance"
-    },
-    {
-      "id": "6a8921fd-a902-455a-ac72-708173d4dde1",
-      "rank": 5,
-      "tags": [
+        "Nvidia",
+        "AMD",
         "China"
       ],
-      "thesis": "China is experiencing its worst credit selloff in years, prompting investor concern over potential contagion across the market. The stress reflects growing doubts about whether local governments are able and willing to rescue troubled state-backed enterprises.",
-      "title": "China credit selloff sparks contagion fears over local government bailouts"
+      "thesis": "After lawmakers added AI chip export controls to a defense bill earlier in the week, legislation to block Nvidia and AMD from selling AI chips to China is now stalled after the U.S. House failed to advance the defense authorization measure.",
+      "title": "Nvidia and AMD China chip export control bills stall as House fails to advance defense measure"
+    },
+    {
+      "id": "3e2aa3e4-e2a0-4ea9-9782-f7009dd31252",
+      "rank": 5,
+      "tags": [
+        "DeepSeek"
+      ],
+      "thesis": "Following recent technical milestones for its DeepSeek-v4.1-Flash model, AI firm DeepSeek is weighing an initial public offering at a $250 billion valuation, potentially filing by February.",
+      "title": "DeepSeek weighs $250B IPO with potential February filing"
     }
   ]
 }

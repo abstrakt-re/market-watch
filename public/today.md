@@ -1,18 +1,18 @@
-# Wave Log — 2026-12-10
+# Wave Log — 2026-12-11
 
-Updated: 2026-12-10T07:19:06.067253-05:00
+Updated: 2026-12-11T07:17:12.915016-05:00
 
-1. **Federal Reserve raises rates 25 bps to 4%–4.25% and projects 50 bps of 2027 hikes**  
-   Defying demands from the White House for rate cuts, the Federal Reserve unanimously raised its benchmark interest rate by 25 basis points to a range of 4% to 4.25%—its second hike of the year—and projected an additional 50 basis points of increases in 2027 to combat inflation. Following the decision and Chair Kevin Warsh's press conference, U.S. Treasuries rallied, Eurozone bond yields edged lower as the euro retreated, gold reversed gains, and U.S. stocks clawed back initial declines while DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions.
+1. **November CPI holds at 3.7% and Nscale data-center pause deepens global tech rout**  
+   Following the Federal Reserve's rate hike to 4%–4.25% and earlier futures declines over data-center financing strains, U.S. November CPI data showed annual inflation holding steady at 3.7% despite a 0.1% monthly dip from lower gasoline prices, as food and electricity costs rose. The stubborn inflation reading reinforced expectations for further Fed rate hikes in 2027 and combined with Nscale's data-center project pause and Nvidia's ongoing crisis to trigger a broad market selloff, sending the Nasdaq 100 down more than 3% on Thursday and dragging down global equities and Bitcoin while boosting U.S. Treasuries and the dollar.
 
-2. **Nvidia files delayed 10-Q disclosing SEC, DOJ, and Commerce probes and cuts Huang's pay to $1**  
-   After missing its initial SEC deadline and facing an S&P credit rating review and congressional scrutiny, Nvidia filed its delayed 10-Q quarterly report, disclosing ongoing investigations by the SEC, DOJ, and Commerce Department into matters related to Megaspeed and others. The company also reduced CEO Jensen Huang's salary to $1 while granting retention bonuses to other executives, as lawmakers added AI chip export controls to a defense bill days before a potential government shutdown.
+2. **Israel ousts Netanyahu for Eisenkot government as Iran de-escalation hopes send oil down 4%**  
+   Gadi Eisenkot won a confidence vote to form a new government in Israel, ending Prime Minister Benjamin Netanyahu's hold on power. Political shifts in Israel and the U.S. raised hopes for a de-escalation in the Iran conflict, sending oil prices down 4% with Brent crude falling below $86 a barrel to its lowest level since August.
 
-3. **Broadcom beats earnings and issues strong guidance on 245% AI chip sales surge**  
-   Broadcom reported an earnings beat and issued strong forward guidance as its AI chip sales rose 245%. The results arrive as the technology sector faces a selloff over AI buildout concerns and Nvidia's regulatory scrutiny.
+3. **Federal Reserve finalizes rules loosening U.S. bank capital requirements over rare dissent**  
+   The Federal Reserve finalized rules loosening post-2008 capital requirements for U.S. banks, allowing them to hold billions of dollars less in capital against economic downturns. The measure passed over a rare dissent from three Democratic-appointed governors who questioned the reduction.
 
-4. **Bank of Canada raises rates to 2.75% for second straight meeting and adopts neutral stance**  
-   The Bank of Canada raised its benchmark overnight rate to 2.75% in its second consecutive hike, with Governor Tiff Macklem citing elevated inflation and cost pressures. Canadian bonds rallied across the curve after the central bank stated the move brings policy to a more neutral level and signaled comfort with waiting for further economic data before acting again.
+4. **Nvidia and AMD China chip export control bills stall as House fails to advance defense measure**  
+   After lawmakers added AI chip export controls to a defense bill earlier in the week, legislation to block Nvidia and AMD from selling AI chips to China is now stalled after the U.S. House failed to advance the defense authorization measure.
 
-5. **China credit selloff sparks contagion fears over local government bailouts**  
-   China is experiencing its worst credit selloff in years, prompting investor concern over potential contagion across the market. The stress reflects growing doubts about whether local governments are able and willing to rescue troubled state-backed enterprises.
+5. **DeepSeek weighs $250B IPO with potential February filing**  
+   Following recent technical milestones for its DeepSeek-v4.1-Flash model, AI firm DeepSeek is weighing an initial public offering at a $250 billion valuation, potentially filing by February.
